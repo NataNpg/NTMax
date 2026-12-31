@@ -1,0 +1,9 @@
+# Mantem LF nos scripts e textos em qualquer checkout (Windows incluso)
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.gif binary
+*.ts binary
+*.tgz binary
+*.apk binary
+*.so binary

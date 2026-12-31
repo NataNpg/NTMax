@@ -1,0 +1,12 @@
+Failed to load resource: net::ERR_FAILED
+Failed to load resource: the server responded with a status of 404 (Not Found)
+[NTMax] adapter ready
+[NTMax] screen login
+[NTMax] camera: requesting
+[NTMax] keyboard bridge installed
+[DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+[NTMax] camera: first request failed NotFoundError
+[NTMax] camera: error NotFoundError Requested device not found
+[NTMax] tv: camera ausente, ativando envio pelo celular
+[NTMax] tv: bridge unavailable 
+[NTMax] splash off

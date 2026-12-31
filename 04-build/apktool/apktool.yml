@@ -1,0 +1,18 @@
+version: 3.0.3
+apkFileName: br.com.comboflix.tv-0.7.3-base.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 23
+  targetSdkVersion: 36
+versionInfo:
+  versionCode: 703
+  versionName: 0.7.3
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- dex
+- png
+- so

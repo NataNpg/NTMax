@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>NTMax</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Sora:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/app.css?v=0.7.3">
+<link rel="stylesheet" href="css/mobile.css?v=0.7.3">
+<link rel="stylesheet" href="css/ntmax.css?v=0.7.3j">
+</head>
+<body>
+<div id="stage">
+  <header id="topbar" hidden>
+    <div class="tb-pill">
+      <div class="brand"><img class="brand-logo top" src="img/ntmax-logo.png" alt="NTMax"></div>
+      <span class="tb-sep"></span>
+      <nav id="menu" data-zone data-exit-left="stay" data-exit-right="#tb-search" data-exit-up="stay"></nav>
+    </div>
+    <div class="tb-right" id="tb-right" data-zone data-exit-left="#menu .menu-item:last-of-type" data-exit-right="stay" data-exit-up="stay">
+      <span class="tb-date" id="tb-date"></span><span class="clock" id="clock"></span>
+      <button class="tb-ic" id="tb-search" data-f data-act="menu" data-to="search" aria-label="Pesquisar"><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></button>
+      <button class="tb-ic" data-f data-act="menu" data-to="account" aria-label="Conta"><svg viewBox="0 0 24 24" width="34" height="34" fill="currentColor"><path d="M19.4 13a7.5 7.5 0 000-2l2.1-1.6-2-3.5-2.5 1a7 7 0 00-1.7-1L15 3h-4l-.4 2.7a7 7 0 00-1.7 1l-2.5-1-2 3.5L6.5 11a7.5 7.5 0 000 2l-2.1 1.6 2 3.5 2.5-1a7 7 0 001.7 1L11 21h4l.4-2.7a7 7 0 001.7-1l2.5 1 2-3.5zM13 15.5A3.5 3.5 0 1113 8.5a3.5 3.5 0 010 7z"/></svg></button>
+      <button class="tb-av" id="tb-av" data-f data-act="profiles" aria-label="Trocar de perfil"></button>
+    </div>
+  </header>
+  <main id="screen"></main>
+  <!-- Seta de voltar na tela (0.6.75): só nas telas sem a barra de cima (detalhe do filme ou série, perfis); ▲ chega nela. -->
+  <button class="tb-ic scr-back" id="scr-back" data-f data-act="back" data-nav-down=".detail-top .actions .btn|.pf-row|.pf-left .kb" aria-label="Voltar" hidden><svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <div id="toast" hidden></div>
+  <div id="dialog" hidden></div>
+  <!-- Abertura NTMax: já aparece quando o HTML é pintado; sai quando a primeira tela real fica pronta (ntmax.js). -->
+  <div id="nt-splash" aria-hidden="true">
+    <div class="nts-bg"><i class="nts-orb nts-orb-a"></i><i class="nts-orb nts-orb-b"></i><i class="nts-orb nts-orb-c"></i></div>
+    <div class="nts-core">
+      <div class="nts-logo-wrap"><img class="nts-logo" src="img/ntmax-logo.png" alt="NTMax"><span class="nts-sheen"></span></div>
+      <p class="nts-tag">Canais · Filmes · Séries · Ao vivo</p>
+      <div class="nts-bar"><i></i></div>
+    </div>
+  </div>
+</div>
+<script src="$WEBAPIS/webapis/webapis.js"></script>
+<script src="js/compat.js?v=0.7.3"></script>
+<script src="js/config.js?v=0.7.3"></script>
+<script src="js/demo-data.js?v=0.7.3"></script>
+<script src="js/creds.js?v=0.7.3"></script>
+<script src="js/devcat.js?v=0.7.3"></script>
+<script src="js/api.js?v=0.7.3"></script>
+<script src="js/keys.js?v=0.7.3"></script>
+<script src="js/nav.js?v=0.7.3"></script>
+<script src="js/store.js?v=0.7.3"></script>
+<script src="js/device.js?v=0.7.3"></script>
+<script src="js/vendor/qrcode.js?v=0.7.3"></script>
+<script src="js/vendor/nacl-fast.min.js?v=0.7.3"></script>
+<script src="js/screens.js?v=0.7.3"></script>
+<script src="js/sync.js?v=0.7.3"></script>
+<script src="js/player.js?v=0.7.3"></script>
+<script src="js/mobile.js?v=0.7.3"></script>
+<script src="js/app.js?v=0.7.3"></script>
+<script src="js/vendor/jsQR.js?v=0.7.3"></script>
+<script src="js/ntmax.js?v=0.7.3j"></script>
+</body>
+</html>

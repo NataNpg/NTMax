@@ -1,0 +1,344 @@
+== emulador NT_NoCam (x86_64, API 37, sem camera) na porta 5560 ==
+inicio: 2026-12-31 03:22:21  apk: 150671911 bytes  sha256: dc6bfcf2809c8c7121c195cd74c99b40b4edbbe5d96ff29554c46ba0708db107
+boot_completed em 52s
+android: 17  sdk: 37  abilist: x86_64,arm64-v8a
+camera declarada no AVD: back=  pacotes de camera: feature:android.hardware.camera, feature:android.hardware.camera.any, feature:android.hardware.camera.autofocus, feature:android.hardware.camera.capability.manual_post_processing, feature:android.hardware.camera.capability.manual_sensor, feature:android.hardware.camera.capability.raw, feature:android.hardware.camera.concurrent, feature:android.hardware.camera.flash, feature:android.hardware.camera.front, feature:android.hardware.camera.level.full
+display: Physical size: 2400x1080
+== instalacao ==
+Performing Incremental Install
+Performing Streamed Install
+Success
+PASS APK instalado no emulador sem camera (install -r)
+codePath=/data/app/~~0aIpE2farn7hoLJoYa0P6g==/com.ntmax.tv-7psUYPykSH5fvk-eZCHj2A== | primaryCpuAbi=x86_64 | versionCode=703 minSdk=23 targetSdk=36 | versionName=0.7.3
+pm clear: Success
+permissoes: android.permission.INTERNET ; android.permission.CAMERA ; android.permission.INTERNET: granted=true ; android.permission.CAMERA: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+rede do emulador: 10.0.2.16 (esperou 2s)
+== abertura ==
+Starting: Intent { cmp=com.ntmax.tv/br.com.comboflix.tv.MainActivity }
+Status: ok
+Activity: com.ntmax.tv/br.com.comboflix.tv.MainActivity
+TotalTime: 5399
+shot 01-login-sem-camera.png: 1067535 bytes
+== console [NTMax] ate o login ==
+12-31 03:24:38.198  1068  1068 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: N with appInfoTitle: NTMax
+12-31 03:24:38.199  1068  1068 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: N with appInfoTitle: NTMax
+12-31 03:24:39.873  1068  1068 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: N with appInfoTitle: NTMax
+12-31 03:24:39.874  1068  1068 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: N with appInfoTitle: NTMax
+12-31 03:24:51.287  2830  2830 I NTMax   : [NTMax] adapter ready (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:51.287  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] adapter ready", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:52.597  2830  2830 I NTMax   : [NTMax] screen login (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:52.597  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] screen login", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:52.597  2830  2830 I NTMax   : [NTMax] camera: requesting (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:52.597  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] camera: requesting", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:52.597  2830  2830 I NTMax   : [NTMax] keyboard bridge installed (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:52.597  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] keyboard bridge installed", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:52.852  2830  2966 I NTMax   : [NTMax] link bridge on port 43811
+12-31 03:24:54.844  2830  2830 I NTMax   : [NTMax] camera: first request failed NotFoundError (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:54.844  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] camera: first request failed NotFoundError", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:54.845  2830  2830 I NTMax   : [NTMax] camera: error NotFoundError Requested device not found (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:54.845  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] camera: error NotFoundError Requested device not found", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:54.845  2830  2830 I NTMax   : [NTMax] tv: camera ausente, ativando envio pelo celular (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:54.845  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] tv: camera ausente, ativando envio pelo celular", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:54.969  2830  2830 I NTMax   : [NTMax] tv: qr ready port=43811 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:54.969  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] tv: qr ready port=43811", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:54.970  2830  2830 I NTMax   : [NTMax] splash off (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:54.970  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] splash off", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+PASS APK entra no modo TV sem camera (tv: qr ready no log; ready=tv, erro da camera=NotFoundError)
+PASS assets novos carregados (ntmax.js?v=0.7.3i)
+screenshot 01-login-sem-camera.png tentativa 1: 1080x2400  QR decodificado: NAO
+screenshot 01-login-sem-camera.png tentativa 2: 1080x2400  QR decodificado: NAO
+PASS QR da tela real decodifica para a URL da ponte (uiautomator dump, tentativa 2)
+URL do QR: http://10.0.2.16:43811/<token:32> (ip 10.0.2.16, porta 43811, token 32 hex)
+PASS IP do QR e o da rede do emulador (site-local em wlan/eth): 10.0.2.16
+PASS token aleatorio de 32 hex na URL
+PASS nenhuma linha [NTMax] do logcat contem o token
+PASS porta do QR bate com o ultimo log tv: qr ready port=43811
+PASS bridge Java abriu a porta 43811 (log link bridge on port)
+PASS adb forward tcp:56092 -> tcp:43811
+== pagina real do app (via forward) ==
+PASS GET /<token> responde 200 com a pagina "Enviar lista para a TV"
+PASS formulario POST para /<token>, campo link e dica do mesmo Wi-Fi
+PASS formulario Xtream na mesma pagina (server, user, pass)
+PASS textos do Xtream na pagina do celular
+PASS cabecalhos: text/html utf-8, no-store, nosniff
+PASS GET com query string tambem responde 200
+PASS GET /<token>/ (barra no fim) responde 200
+PASS token errado responde 404 "Endereco expirado"
+PASS raiz "/" sem token responde 404
+PASS POST com link vazio responde 400 pedindo o link (form de novo)
+PASS POST so com espacos responde 400
+PASS POST sem o campo link responde 400
+PASS POST com campos Xtream vazios responde 400 pedindo servidor/usuario/senha
+PASS POST com Xtream pela metade (sem senha) responde 400
+PASS PUT responde 405
+PASS pagina nao reflete o texto enviado (HTML estatico)
+PASS pedidos invalidos nao entregam nada ao WebView
+adb reverse tcp:55318 -> tcp:55318: 55318
+tdServer HTTPS (certificado de teste autoassinado, CN=ntmax-teste-local) tcp:55324: adb reverse 55324
+== envio do link sintetico: http://127.0.0.1:55318/lista.m3u ==
+PASS POST com o link responde 200 "Link enviado!"
+tdServer: GET /lista.m3u (de 127.0.0.1)
+lista carregada apos 2s (done=true)
+depois do link: tela do app aberta (Crie o seu perfil) = true
+shot 02-depois-do-link.png: 61385 bytes
+== console [NTMax] (fim) ==
+12-31 03:24:51.287  2830  2830 I NTMax   : [NTMax] adapter ready (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:51.287  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] adapter ready", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:52.597  2830  2830 I NTMax   : [NTMax] screen login (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:52.597  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] screen login", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:52.597  2830  2830 I NTMax   : [NTMax] camera: requesting (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:52.597  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] camera: requesting", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:52.597  2830  2830 I NTMax   : [NTMax] keyboard bridge installed (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:52.597  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] keyboard bridge installed", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:52.852  2830  2966 I NTMax   : [NTMax] link bridge on port 43811
+12-31 03:24:54.844  2830  2830 I NTMax   : [NTMax] camera: first request failed NotFoundError (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:54.844  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] camera: first request failed NotFoundError", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:54.845  2830  2830 I NTMax   : [NTMax] camera: error NotFoundError Requested device not found (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:54.845  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] camera: error NotFoundError Requested device not found", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:54.845  2830  2830 I NTMax   : [NTMax] tv: camera ausente, ativando envio pelo celular (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:54.845  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] tv: camera ausente, ativando envio pelo celular", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:54.969  2830  2830 I NTMax   : [NTMax] tv: qr ready port=43811 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:54.969  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] tv: qr ready port=43811", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:24:54.970  2830  2830 I NTMax   : [NTMax] splash off (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:24:54.970  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] splash off", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:26:32.327  2830  4293 I NTMax   : [NTMax] link received from phone len=32
+12-31 03:26:32.731  2830  2966 I NTMax   : [NTMax] ingest start kind=m3u id=lmyb05gygbz8 job=1 host=127.0.0.1
+12-31 03:26:32.858  2830  2830 I NTMax   : [NTMax] tv: link from phone len=32 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:26:32.858  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] tv: link from phone len=32", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:26:32.858  2830  2830 I NTMax   : [NTMax] input len=32 kind=url (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:26:32.859  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] input len=32 kind=url", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:26:32.859  2830  2830 I NTMax   : [NTMax] fetch start http://127.0.0.1:55318/lista.m3u (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:26:32.860  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] fetch start http://127.0.0.1:55318/lista.m3u", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:26:32.880  2830  4294 I NTMax   : [NTMax] ingest read kind=m3u id=lmyb05gygbz8 items=8 bytes=906 ms=149
+12-31 03:26:32.910  2830  4294 I NTMax   : [NTMax] ingest finalize kind=m3u id=lmyb05gygbz8 series=1 ms=1
+12-31 03:26:32.911  2830  4294 I NTMax   : [NTMax] ingest done kind=m3u id=lmyb05gygbz8 items=8 channels=3 movies=2 series=1 bytes=906 ms=179
+12-31 03:26:33.154  2830  2966 I NTMax   : [NTMax] link bridge off
+12-31 03:26:33.771  2830  2830 I NTMax   : [NTMax] fetch done status=200 bytes=906 ms=179 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:26:33.791  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] fetch done status=200 bytes=906 ms=179", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:26:33.794  2830  2830 I NTMax   : [NTMax] list added id=lmyb05gygbz8 existed=false bytes=906 persisted=true (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:26:33.794  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] list added id=lmyb05gygbz8 existed=false bytes=906 persisted=true", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:26:33.795  2830  2830 I NTMax   : [NTMax] list ready id=lmyb05gygbz8 existed=false count=8 persisted=true (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:26:33.795  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] list ready id=lmyb05gygbz8 existed=false count=8 persisted=true", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:26:33.795  2830  2830 I NTMax   : [NTMax] tv: link mode off (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:26:33.795  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] tv: link mode off", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+12-31 03:26:33.795  2830  2830 I NTMax   : [NTMax] catalog built channels=3 movies=2 series=1 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:26:33.795  2830  2830 I chromium: [INFO:CONSOLE:22] "[NTMax] catalog built channels=3 movies=2 series=1", source: file:///android_asset/www/js/ntmax.js?v=0.7.3i (22)
+== verificacoes ==
+PASS Java recebeu o link do celular (link received from phone len=32)
+PASS WebView recebeu o link (tv: link from phone len=32)
+PASS WebView pediu a lista pelo adb reverse (fetch start http://127.0.0.1:55318/lista.m3u)
+PASS download da lista terminou com status 200
+PASS lista sintetica lida e salva (list added, list ready count=8)
+PASS ponte nativa iniciou o download M3U (ingest start kind=m3u host=127.0.0.1)
+PASS ponte nativa baixou e separou a lista M3U (ingest done items=8 channels=3 movies=2 series=1)
+PASS catalogo montado dos arquivos nativos (catalog built channels=3 movies=2 series=1)
+PASS depois do login via QR o app abriu a tela dele (Crie o seu perfil) com a lista salva
+PASS login concluiu: tv: link mode off e link bridge off no log
+linhas FATAL/AndroidRuntime no logcat (de outros processos do sistema):
+12-31 03:25:39.879  3620  3620 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 03:25:39.928  3620  3620 I AndroidRuntime: Using default boot image
+12-31 03:25:39.929  3620  3620 I AndroidRuntime: Leaving lock profiling enabled
+12-31 03:25:41.130  3620  3620 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 03:25:46.412  3620  3620 D AndroidRuntime: Shutting down VM
+12-31 03:26:15.991  4048  4048 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 03:26:16.057  4048  4048 I AndroidRuntime: Using default boot image
+12-31 03:26:16.057  4048  4048 I AndroidRuntime: Leaving lock profiling enabled
+12-31 03:26:16.722  4048  4048 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-31 03:26:19.440  4048  4048 D AndroidRuntime: Shutting down VM
+12-31 03:26:38.001  4372  4372 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-31 03:26:38.011  4372  4372 I AndroidRuntime: Using default boot image
+pid do NTMax: 2830  crash buffer: (vazio)
+PASS sem crash do NTMax no logcat (buffer de crash sem com.ntmax.tv; 15 linha(s) FATAL/AndroidRuntime de outros processos ignoradas)
+PASS log do app nao expoe o token
+top activity: topResumedActivity=ActivityRecord{30382159 u0 com.ntmax.tv/br.com.comboflix.tv.MainActivity t224}
+PASS NTMax continua na frente (sem crash/tela de erro)
+PASS pagina local sai do ar depois do login (sem token valido: 0)
+tv: link mode off no log do app (tag NTMax): 1 vez(es)
+PASS modo link encerrado uma unica vez (tag NTMax; a linha espelhada em chromium nao conta)
+== Xtream: reinicia o app do zero (pm clear) para um QR novo ==
+pm clear: Success
+Starting: Intent { cmp=com.ntmax.tv/br.com.comboflix.tv.MainActivity }
+Status: timeout
+Activity: com.ntmax.tv/br.com.comboflix.tv.MainActivity
+PASS app reaberto do zero entra de novo no modo TV (tv: qr ready no log)
+shot 03-login-tv-xtream.png: 392358 bytes
+screenshot 03-login-tv-xtream.png tentativa 1: 1080x2400  QR decodificado: NAO
+screenshot 03-login-tv-xtream.png tentativa 2: 1080x2400  QR decodificado: NAO
+PASS QR novo da tela real decodifica (uiautomator dump, tentativa 2)
+URL do QR (Xtream): http://10.0.2.15:46661/<token:32> (ip 10.0.2.15, porta 46661, token 32 hex)
+PASS QR novo tem token diferente do primeiro
+PASS porta do QR novo bate com o ultimo log tv: qr ready port=46661
+PASS token do QR novo nao aparece nas linhas [NTMax] do logcat
+PASS adb forward tcp:53961 -> tcp:46661
+== Xtream: 1) senha errada pelo celular (nao pode entrar) ==
+PASS POST Xtream com senha errada responde 200 "Link enviado!"
+tdServer: GET /xt/player_api.php (de 127.0.0.1)
+senha errada: erro detectado em 2s (wrongDone=true)
+shot 03b-xtream-senha-errada.png: 389882 bytes
+PASS Java recebeu o Xtream do celular (xtream received from phone host=127.0.0.1)
+PASS WebView recebeu o Xtream (tv: xtream from phone host=127.0.0.1)
+PASS ponte nativa iniciou o Xtream (ingest start kind=xtream host=127.0.0.1)
+PASS senha errada: ponte nativa reportou "Usuario ou senha Xtream incorretos."
+PASS senha errada: WebView recebeu a falha (xtream fail msg=...)
+PASS senha errada nao salva lista nem encerra o modo link
+PASS pagina do celular continua no ar depois da senha errada (TV segue no modo link)
+PASS log do app nao expoe usuario/senha do Xtream
+== Xtream: 1b) servidor que nao existe (DNS nao acha) pelo celular ==
+PASS POST Xtream com servidor inexistente responde 200 "Link enviado!" (a pagina do celular so entrega)
+servidor inexistente: erro detectado em NAO apareceu em 60s
+shot 03c-xtream-servidor-inexistente.png: 388246 bytes
+PASS servidor inexistente: causa real registrada (ingest err ex=UnknownHostException host=naoexiste.invalid)
+PASS servidor inexistente: tentou o outro esquema antes de desistir (ingest retry why=scheme-https)
+PASS servidor inexistente: mensagem especifica "Nao achei o servidor Xtream (naoexiste.invalid)"
+PASS servidor inexistente: WebView recebeu a mensagem especifica (xtream fail msg=...)
+PASS servidor inexistente nao salva lista nem encerra o modo link
+== Xtream: 1c) servidor que recusa a conexao (porta fechada) pelo celular ==
+PASS POST Xtream com porta fechada responde 200 "Link enviado!"
+porta fechada: erro detectado em NAO apareceu em 45s (porta livre no PC sem adb reverse: 58120)
+shot 03d-xtream-porta-fechada.png: 388616 bytes
+PASS porta fechada: causa real registrada (ingest err ex=ConnectException host=127.0.0.1)
+PASS porta fechada: mensagem especifica "O servidor Xtream (127.0.0.1) recusou a conexao. Confira o endereco e a porta."
+PASS porta fechada: WebView recebeu a mensagem especifica (xtream fail msg=...)
+PASS porta fechada nao salva lista nem encerra o modo link
+PASS pagina do celular continua no ar depois das falhas de conexao (TV segue no modo link)
+PASS log do app nao expoe usuario/senha do Xtream (falhas de conexao)
+AVISO: alguma falha de conexao nao apareceu no tempo esperado; veja o console [NTMax]
+== Xtream: 2) dados certos pelo celular (lista sintetica: 2 canais, 2 filmes, 1 serie = 5 itens) ==
+PASS POST Xtream com dados certos responde 200 "Link enviado!"
+tdServer: GET /xt/player_api.php (de 127.0.0.1)
+tdServer: GET /xt/player_api.php action=get_live_categories (de 127.0.0.1)
+tdServer: GET /xt/player_api.php action=get_live_streams (de 127.0.0.1)
+tdServer: GET /xt/player_api.php action=get_vod_categories (de 127.0.0.1)
+tdServer: GET /xt/player_api.php action=get_vod_streams (de 127.0.0.1)
+tdServer: GET /xt/player_api.php action=get_series_categories (de 127.0.0.1)
+tdServer: GET /xt/player_api.php action=get_series (de 127.0.0.1)
+Xtream carregado apos 2s (done=true)
+depois do Xtream: tela do app aberta (Crie o seu perfil) = true
+shot 04-home-xtream.png: 61385 bytes
+== console [NTMax] do Xtream (tag NTMax, filtrado) ==
+12-31 03:27:10.785  4553  4553 I NTMax   : [NTMax] adapter ready (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:27:18.160  4553  4662 I NTMax   : [NTMax] link bridge on port 44401
+12-31 03:27:18.418  4553  4553 I NTMax   : [NTMax] tv: camera ausente, ativando envio pelo celular (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:27:23.982  4553  4553 I NTMax   : [NTMax] tv: qr ready port=44401 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:27:45.044  4553  4553 I NTMax   : [NTMax] adapter ready (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:27:45.246  4553  4553 I NTMax   : [NTMax] tv: camera ausente, ativando envio pelo celular (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:27:45.390  4553  4662 I NTMax   : [NTMax] link bridge on port 46661
+12-31 03:27:47.812  4553  4553 I NTMax   : [NTMax] tv: qr ready port=46661 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:29:45.999  4553  5128 I NTMax   : [NTMax] xtream received from phone host=127.0.0.1
+12-31 03:29:46.061  4553  4553 I NTMax   : [NTMax] tv: xtream from phone host=127.0.0.1 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:29:46.098  4553  4662 I NTMax   : [NTMax] ingest start kind=xtream id=lmyb09m4vpf0 job=1 host=127.0.0.1
+12-31 03:29:46.106  4553  4553 I NTMax   : [NTMax] xtream start host=127.0.0.1 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:29:46.160  4553  5129 I NTMax   : [NTMax] ingest fail kind=xtream id=lmyb09m4vpf0 msg=Usuario ou senha Xtream incorretos. Confira e tente de novo.
+12-31 03:29:46.509  4553  4553 I NTMax   : [NTMax] xtream fail ms=414 msg=Usuario ou senha Xtream incorretos. Confira e tente de novo. (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:29:51.993  4553  5146 I NTMax   : [NTMax] xtream received from phone host=naoexiste.invalid
+12-31 03:29:52.000  4553  4553 I NTMax   : [NTMax] tv: xtream from phone host=naoexiste.invalid (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:29:52.001  4553  4553 I NTMax   : [NTMax] xtream start host=naoexiste.invalid (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:29:52.003  4553  4662 I NTMax   : [NTMax] ingest start kind=xtream id=lmyb09qpsbvp job=2 host=naoexiste.invalid
+12-31 03:29:52.045  4553  5147 I NTMax   : [NTMax] ingest retry kind=xtream id=lmyb09qpsbvp why=scheme-https host=naoexiste.invalid
+12-31 03:29:52.046  4553  5147 I NTMax   : [NTMax] ingest err kind=xtream id=lmyb09qpsbvp ex=UnknownHostException host=naoexiste.invalid
+12-31 03:29:52.046  4553  5147 I NTMax   : [NTMax] ingest fail kind=xtream id=lmyb09qpsbvp msg=Nao achei o servidor Xtream (naoexiste.invalid). Confira o endereco (ex.: http://servidor.com:8080) e se a TV esta com internet.
+12-31 03:29:52.049  4553  4553 I NTMax   : [NTMax] xtream fail ms=48 msg=Nao achei o servidor Xtream (naoexiste.invalid). Confira o endereco (ex.: http://servidor.com:8080) e se a TV esta com internet. (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:31:29.397  4553  5348 I NTMax   : [NTMax] xtream received from phone host=127.0.0.1
+12-31 03:31:29.402  4553  4553 I NTMax   : [NTMax] tv: xtream from phone host=127.0.0.1 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:31:29.405  4553  4553 I NTMax   : [NTMax] xtream start host=127.0.0.1 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:31:29.406  4553  4662 I NTMax   : [NTMax] ingest start kind=xtream id=lmyb0btvfcpa job=3 host=127.0.0.1
+12-31 03:31:29.411  4553  5349 I NTMax   : [NTMax] ingest retry kind=xtream id=lmyb0btvfcpa why=scheme-https host=127.0.0.1
+12-31 03:31:29.413  4553  5349 I NTMax   : [NTMax] ingest err kind=xtream id=lmyb0btvfcpa ex=ConnectException host=127.0.0.1
+12-31 03:31:29.414  4553  5349 I NTMax   : [NTMax] ingest fail kind=xtream id=lmyb0btvfcpa msg=O servidor Xtream (127.0.0.1) recusou a conexao. Confira o endereco e a porta.
+12-31 03:31:29.415  4553  4553 I NTMax   : [NTMax] xtream fail ms=12 msg=O servidor Xtream (127.0.0.1) recusou a conexao. Confira o endereco e a porta. (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:32:42.179  4553  5537 I NTMax   : [NTMax] xtream received from phone host=127.0.0.1
+12-31 03:32:42.184  4553  4553 I NTMax   : [NTMax] tv: xtream from phone host=127.0.0.1 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:32:42.185  4553  4662 I NTMax   : [NTMax] ingest start kind=xtream id=lmyb0de1430r job=4 host=127.0.0.1
+12-31 03:32:42.186  4553  4553 I NTMax   : [NTMax] xtream start host=127.0.0.1 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:32:42.285  4553  5538 I NTMax   : [NTMax] ingest done kind=xtream id=lmyb0de1430r items=5 channels=2 movies=2 series=1 bytes=964 ms=99
+12-31 03:32:42.615  4553  4553 I NTMax   : [NTMax] xtream done items=5 ms=99 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:32:42.615  4553  4553 I NTMax   : [NTMax] list added id=lmyb0de1430r existed=false bytes=964 persisted=true (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:32:42.616  4553  4553 I NTMax   : [NTMax] list ready id=lmyb0de1430r existed=false count=5 persisted=true (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:32:42.677  4553  4662 I NTMax   : [NTMax] link bridge off
+12-31 03:32:42.766  4553  4553 I NTMax   : [NTMax] tv: link mode off (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:32:42.823  4553  4553 I NTMax   : [NTMax] devcat source xtream host=127.0.0.1 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:32:42.826  4553  4553 I NTMax   : [NTMax] catalog built channels=2 movies=2 series=1 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+== verificacoes Xtream ==
+PASS login Xtream concluiu: tv: link mode off e link bridge off no log
+PASS ponte nativa iniciou o Xtream com os dados certos (ingest start kind=xtream host=127.0.0.1)
+PASS ponte nativa baixou o Xtream (ingest done items=5 channels=2 movies=2 series=1)
+PASS WebView recebeu os 5 itens do Xtream (xtream done items=5)
+PASS lista Xtream salva (list added, list ready count=5 persisted=true)
+PASS DevCat ligado a fonte Xtream (devcat source xtream host=127.0.0.1)
+PASS catalogo Xtream montado (catalog built channels=2 movies=2 series=1)
+PASS depois do login Xtream o app abriu a tela dele (Crie o seu perfil) com a lista salva
+PASS log do app nao expoe usuario/senha do Xtream
+tv: link mode off no log do app (tag NTMax, rodada Xtream): 1 vez(es)
+PASS modo link encerrado uma unica vez na rodada Xtream
+pid do NTMax: 4553  crash buffer: (vazio)
+PASS sem crash do NTMax na rodada Xtream
+top activity: topResumedActivity=ActivityRecord{38820462 u0 com.ntmax.tv/br.com.comboflix.tv.MainActivity t237}
+PASS NTMax na frente depois do login Xtream
+PASS pagina local do Xtream sai do ar depois do login (sem token valido: 0)
+PASS player_api.php sintetico recebeu as 6 consultas do Xtream (get_live_categories, get_live_streams, get_vod_categories, get_vod_streams, get_series_categories, get_series)
+== Xtream HTTPS autoassinado: reinicia o app do zero (pm clear) para um QR novo ==
+pm clear: Success
+Starting: Intent { cmp=com.ntmax.tv/br.com.comboflix.tv.MainActivity }
+Status: ok
+Activity: com.ntmax.tv/br.com.comboflix.tv.MainActivity
+TotalTime: 3534
+PASS app reaberto (rodada HTTPS) entra no modo TV (tv: qr ready no log)
+shot 05-login-tv-https.png: 1045025 bytes
+screenshot 05-login-tv-https.png tentativa 1: 1080x2400  QR decodificado: NAO
+screenshot 05-login-tv-https.png tentativa 2: 1080x2400  QR decodificado: NAO
+PASS QR da rodada HTTPS decodifica (uiautomator dump, tentativa 2)
+URL do QR (HTTPS): http://10.0.2.15:46621/<token:32> (ip 10.0.2.15, porta 46621, token 32 hex)
+PASS token do QR novo nao aparece nas linhas [NTMax] do logcat
+PASS adb forward tcp:54426 -> tcp:46621
+PASS POST Xtream HTTPS (certificado autoassinado) responde 200 "Link enviado!"
+tdServer: GET /xt/player_api.php (de 127.0.0.1)
+tdServer: GET /xt/player_api.php action=get_live_categories (de 127.0.0.1)
+tdServer: GET /xt/player_api.php action=get_live_streams (de 127.0.0.1)
+tdServer: GET /xt/player_api.php action=get_vod_categories (de 127.0.0.1)
+tdServer: GET /xt/player_api.php action=get_vod_streams (de 127.0.0.1)
+tdServer: GET /xt/player_api.php action=get_series_categories (de 127.0.0.1)
+tdServer: GET /xt/player_api.php action=get_series (de 127.0.0.1)
+Xtream HTTPS carregado apos 3s (done=true)
+depois do Xtream HTTPS: tela do app aberta (Crie o seu perfil) = true
+shot 06-home-xtream-https.png: 61385 bytes
+== console [NTMax] do Xtream HTTPS (tag NTMax, filtrado) ==
+12-31 03:33:04.425  5647  5707 I NTMax   : [NTMax] link bridge on port 46621
+12-31 03:33:05.169  5647  5647 I NTMax   : [NTMax] tv: camera ausente, ativando envio pelo celular (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:33:05.169  5647  5647 I NTMax   : [NTMax] tv: qr ready port=46621 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:34:59.335  5647  5831 I NTMax   : [NTMax] xtream received from phone host=127.0.0.1
+12-31 03:34:59.496  5647  5707 I NTMax   : [NTMax] ingest start kind=xtream id=lmyb0gbz86sm job=1 host=127.0.0.1
+12-31 03:34:59.577  5647  5647 I NTMax   : [NTMax] tv: xtream from phone host=127.0.0.1 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:34:59.578  5647  5647 I NTMax   : [NTMax] xtream start host=127.0.0.1 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:34:59.681  5647  5832 I NTMax   : [NTMax] ingest retry kind=xtream id=lmyb0gbz86sm why=tls host=127.0.0.1
+12-31 03:34:59.773  5647  5832 I NTMax   : [NTMax] ingest retry kind=xtream id=lmyb0gbz86sm why=tls host=127.0.0.1
+12-31 03:34:59.813  5647  5832 I NTMax   : [NTMax] ingest retry kind=xtream id=lmyb0gbz86sm why=tls host=127.0.0.1
+12-31 03:34:59.863  5647  5832 I NTMax   : [NTMax] ingest retry kind=xtream id=lmyb0gbz86sm why=tls host=127.0.0.1
+12-31 03:34:59.946  5647  5832 I NTMax   : [NTMax] ingest retry kind=xtream id=lmyb0gbz86sm why=tls host=127.0.0.1
+12-31 03:35:00.319  5647  5832 I NTMax   : [NTMax] ingest retry kind=xtream id=lmyb0gbz86sm why=tls host=127.0.0.1
+12-31 03:35:00.949  5647  5832 I NTMax   : [NTMax] ingest retry kind=xtream id=lmyb0gbz86sm why=tls host=127.0.0.1
+12-31 03:35:01.137  5647  5832 I NTMax   : [NTMax] ingest done kind=xtream id=lmyb0gbz86sm items=5 channels=2 movies=2 series=1 bytes=964 ms=1641
+12-31 03:35:01.206  5647  5707 I NTMax   : [NTMax] link bridge off
+12-31 03:35:01.264  5647  5647 I NTMax   : [NTMax] xtream done items=5 ms=1641 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:35:01.264  5647  5647 I NTMax   : [NTMax] list added id=lmyb0gbz86sm existed=false bytes=964 persisted=true (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:35:01.265  5647  5647 I NTMax   : [NTMax] list ready id=lmyb0gbz86sm existed=false count=5 persisted=true (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:35:01.265  5647  5647 I NTMax   : [NTMax] tv: link mode off (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:35:01.265  5647  5647 I NTMax   : [NTMax] devcat source xtream host=127.0.0.1 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+12-31 03:35:01.265  5647  5647 I NTMax   : [NTMax] catalog built channels=2 movies=2 series=1 (file:///android_asset/www/js/ntmax.js?v=0.7.3i:22)
+== verificacoes Xtream HTTPS ==
+PASS HTTPS autoassinado: app repetiu aceitando o certificado do servidor (ingest retry why=tls)
+PASS login Xtream HTTPS concluiu: tv: link mode off e link bridge off no log
+PASS ponte nativa baixou o Xtream por HTTPS (ingest done items=5 channels=2 movies=2 series=1)
+PASS WebView recebeu os 5 itens do Xtream HTTPS (xtream done items=5)
+PASS lista Xtream HTTPS salva (list added, list ready count=5 persisted=true)
+PASS DevCat ligado a fonte Xtream HTTPS (devcat source xtream host=127.0.0.1)
+PASS depois do login Xtream HTTPS o app abriu a tela dele (Crie o seu perfil) com a lista salva
+PASS player_api.php HTTPS recebeu as 7 consultas do Xtream (1 login + 6 listas; recebeu 7)
+PASS log do app nao expoe usuario/senha do Xtream (HTTPS)
+pid do NTMax: 5647  crash buffer: (vazio)
+PASS sem crash do NTMax na rodada Xtream HTTPS
+PASS modo link encerrado uma unica vez na rodada Xtream HTTPS
+top activity: topResumedActivity=ActivityRecord{229385370 u0 com.ntmax.tv/br.com.comboflix.tv.MainActivity t242}
+PASS NTMax na frente depois do login Xtream HTTPS
+fim: 2026-12-31 03:35:11
+TODOS OS PASSOS PASSARAM
+e2e exit=0

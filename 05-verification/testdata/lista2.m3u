@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 group-title="Outro",Canal Lista Dois A
+http://127.0.0.1:8099/canal1.ts
+#EXTINF:-1 group-title="Outro",Canal Lista Dois B
+http://127.0.0.1:8099/canal2.m3u8

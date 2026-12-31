@@ -1,0 +1,17 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="t1" tvg-logo="http://127.0.0.1:8099/logo-inexistente.png" group-title="Teste",Canal Teste TS
+http://127.0.0.1:8099/canal1.ts
+#EXTINF:-1 tvg-id="t2" group-title="Teste",Canal Teste HLS
+http://127.0.0.1:8099/canal2.m3u8
+#EXTINF:-1 tvg-id="t3" group-title="Filmes",Filme Teste Um (2020) [1080p]
+http://127.0.0.1:8099/canal3.mp4
+#EXTINF:-1 tvg-id="t4" group-title="Filmes",Canal Offline Teste
+http://127.0.0.1:8099/nao-existe.ts
+#EXTINF:-1 tvg-id="t5" group-title="Filmes",Filme Teste Dois [Dublado]
+http://127.0.0.1:8099/canal3.mp4
+#EXTINF:-1 tvg-id="t6" group-title="Séries",Serie Teste S01E01 - Primeiro Episodio
+http://127.0.0.1:8099/canal3.mp4
+#EXTINF:-1 tvg-id="t7" group-title="Séries",Serie Teste S01E02 - Segundo Episodio
+http://127.0.0.1:8099/canal3.mp4
+#EXTINF:-1 tvg-id="t8" group-title="Séries",Serie Teste S02E01 - Terceiro Episodio
+http://127.0.0.1:8099/canal3.mp4

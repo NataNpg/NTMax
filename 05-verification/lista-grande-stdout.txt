@@ -1,0 +1,6 @@
+== lista grande sintetica: 290366 itens (202366 canais + 58000 filmes + 30000 episodios de 3000 series) ==
+inicio: 2026-12-31 03:35:43  apk: 150671911 bytes  sha256: dc6bfcf2809c8c7121c195cd74c99b40b4edbbe5d96ff29554c46ba0708db107
+== emulador NT_NoCam (x86_64, API 37, sem camera) na porta 5560 ==
+boot_completed em 53s
+== instalacao ==
+

@@ -1,0 +1,224 @@
+/* NTMax — complementos para as telas originais (campo de link e camera do QR). */
+
+/* Campo de link dentro de .lg-field (mesmo visual do app, com input de texto) */
+.nt-field { position: relative; cursor: text; }
+.nt-field .nt-input {
+  display: block; width: 100%; height: 58px; margin: 2px 0 0; padding: 0;
+  background: transparent; border: 0; outline: none; box-shadow: none;
+  color: #F5F5F5;
+  font: 700 32px "Sora", "SamsungOne", -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", sans-serif;
+  letter-spacing: 0; text-overflow: ellipsis; cursor: text; min-width: 0;
+}
+.nt-field .nt-input::placeholder { color: #6B6B74; font-weight: 400; font-size: 28px; opacity: 1; }
+.nt-field .nt-input::-webkit-input-placeholder { color: #6B6B74; font-weight: 400; font-size: 28px; opacity: 1; }
+
+/* Camera do QR dentro do .qr-frame original */
+.nt-cam {
+  position: relative; width: 240px; height: 240px; border-radius: 16px; overflow: hidden; background: #000;
+}
+.nt-cam video {
+  position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; display: block; background: #000;
+}
+.nt-cam .nt-frame {
+  position: absolute; left: 16px; top: 16px; right: 16px; bottom: 16px;
+  border: 4px solid #E50914; border-radius: 14px; pointer-events: none;
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, .18);
+}
+.nt-cam .nt-camoff {
+  display: none; position: absolute; left: 0; top: 0; right: 0; bottom: 0;
+  padding: 22px; align-items: center; justify-content: center; text-align: center;
+  color: #F5F5F5; font: 600 18px/1.35 "Figtree", "SamsungOne", -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: radial-gradient(circle at 50% 40%, #2A2A30, #111113);
+}
+.nt-cam.nt-nocam video { display: none; }
+.nt-cam.nt-nocam .nt-frame { border-color: rgba(229, 9, 20, .5); box-shadow: none; }
+.nt-cam.nt-nocam .nt-camoff { display: flex; }
+
+/* TV sem camera: QR na TV, o celular envia o link */
+.nt-cam .nt-tvqr {
+  display: none; position: absolute; left: 0; top: 0; right: 0; bottom: 0; background: #fff;
+  -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center;
+}
+.nt-cam.nt-tv { width: 280px; height: 280px; border-radius: 14px; background: #fff; }
+.nt-cam.nt-tv video, .nt-cam.nt-tv .nt-frame, .nt-cam.nt-tv .nt-camoff { display: none; }
+.nt-cam.nt-tv .nt-tvqr { display: -webkit-flex; display: flex; }
+.nt-tvqr img { display: none; max-width: 100%; max-height: 100%; image-rendering: pixelated; }
+.nt-tvqr-wait { color: #333; font: 600 18px "Figtree", "SamsungOne", -apple-system, "Segoe UI", Roboto, sans-serif; }
+.nt-tvurl {
+  display: none; margin: 0 0 22px; padding: 10px 14px; border-radius: 12px; background: rgba(255,255,255,.06);
+  color: #B9B9C2; font: 500 20px/1.35 monospace; word-break: break-all;
+}
+.act.nt-tvmode .nt-tvurl { display: block; }
+.act.nt-tvmode.over .act-qr { display: block; }
+.act.nt-tvmode.over .act-side-row { display: -webkit-flex; display: flex; }
+
+/* mensagens e status */
+.lg-msg.ok { color: #86EFAC; }
+.act-status span { line-height: 1.25; }
+
+/* Abas Link M3U / Xtream e campos do Xtream */
+.nt-tabs { display: -webkit-flex; display: flex; gap: 12px; margin: 0 0 14px; }
+.nt-tab {
+  -webkit-flex: 1; flex: 1; height: 46px; padding: 0 10px;
+  border-radius: 14px; border: 2px solid rgba(255,255,255,.10);
+  background: #1E1E22; color: #A3A3AB; cursor: pointer; outline: none;
+  font: 700 20px "Sora", "SamsungOne", -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", sans-serif;
+}
+.nt-tab.active { border-color: #E50914; background: #2A1518; color: #F5F5F5; }
+.nt-tab:focus { box-shadow: 0 0 0 4px rgba(229, 9, 20, .25); }
+.nt-tabs[data-tab="m3u"] ~ .nt-pane-xtream { display: none; }
+.nt-tabs[data-tab="xtream"] ~ .nt-pane-m3u { display: none; }
+.nt-pane { display: block; }
+.nt-field-sm { height: 70px; padding: 7px 22px; margin-bottom: 8px; border-radius: 16px; }
+.nt-field-sm span { font-size: 14px; line-height: 1.15; letter-spacing: .1em; }
+.nt-field-sm .nt-input { height: 36px; margin-top: 0; font-size: 24px; }
+.nt-field-sm .nt-input::placeholder { font-size: 22px; }
+.act-login .act-lead { margin-bottom: 20px; font-size: 24px; line-height: 1.3; }
+.ml-add-main .nt-add-box { padding-top: 28px; padding-bottom: 26px; }
+.ml-add-main .nt-add-box h1 { font-size: 46px; margin-bottom: 8px; }
+.ml-add-main .nt-add-box .act-lead { margin-bottom: 14px; font-size: 21px; line-height: 1.28; }
+.ml-add-main .nt-add-box .nt-tabs { margin-bottom: 10px; }
+
+/* ================= Configuracoes: cartao "Solicitar lista pelo WhatsApp" ================= */
+/* A coluna da esquerda vira uma coluna: cartao da assinatura em cima, WhatsApp embaixo. */
+.acc2 .nt-acc-left {
+  -webkit-flex: 0 0 560px; flex: 0 0 560px; min-width: 0;
+  display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column;
+}
+.acc2 .nt-acc-left .acc-sum { -webkit-flex: 0 0 auto; flex: 0 0 auto; width: 100%; }
+.nt-wa {
+  display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center;
+  margin-top: 22px; padding: 18px 20px; box-sizing: border-box;
+  background: #141419; border: 2px solid rgba(255, 255, 255, .06); border-radius: 20px;
+  color: #F5F5F7; text-decoration: none; cursor: pointer; outline: none;
+}
+.nt-wa:hover, .nt-wa:focus-visible { border-color: rgba(74, 222, 128, .55); }
+.nt-wa-qr {
+  -webkit-flex: none; flex: none; width: 196px; height: 196px; padding: 8px; box-sizing: border-box;
+  display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center;
+  background: #fff; border-radius: 16px;
+}
+.nt-wa-qr img { display: block; width: 180px; height: 180px; image-rendering: pixelated; }
+.nt-wa-t { -webkit-flex: 1 1 auto; flex: 1 1 auto; min-width: 0; margin-left: 20px; display: block; }
+.nt-wa-eyebrow {
+  display: block; margin: 0 0 6px;
+  font: 700 15px "Sora", "SamsungOne", -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", sans-serif;
+  letter-spacing: .16em; text-transform: uppercase; color: rgba(245, 245, 247, .42);
+}
+.nt-wa-title {
+  display: block; margin: 0 0 8px;
+  font: 700 25px/1.15 "Sora", "SamsungOne", -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", sans-serif;
+  color: #F5F5F7;
+}
+.nt-wa-sub {
+  display: block; margin: 0 0 12px;
+  font: 500 17px/1.3 "Figtree", "SamsungOne", -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", sans-serif;
+  color: rgba(245, 245, 247, .62);
+}
+.nt-wa-num {
+  display: block;
+  font: 700 25px/1.1 "Sora", "SamsungOne", -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", sans-serif;
+  color: #4ADE80; white-space: nowrap;
+}
+
+/* ================= Abertura (splash) ================= */
+#nt-splash {
+  position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: 9000;
+  display: -webkit-flex; display: flex; -webkit-align-items: center; align-items: center; -webkit-justify-content: center; justify-content: center;
+  overflow: hidden; background: #070709; color: #F5F5F5; pointer-events: none;
+  opacity: 1;
+  -webkit-transition: opacity .62s ease, -webkit-transform .62s ease; transition: opacity .62s ease, transform .62s ease;
+}
+#nt-splash::after {
+  content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; pointer-events: none;
+  background: radial-gradient(ellipse at 50% 50%, rgba(0, 0, 0, 0) 46%, rgba(0, 0, 0, .62) 100%);
+}
+#nt-splash.nts-out { opacity: 0; -webkit-transform: scale(1.045); transform: scale(1.045); }
+
+.nts-bg { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }
+.nts-orb { position: absolute; display: block; border-radius: 50%; pointer-events: none; }
+.nts-orb-a {
+  left: 50%; top: 46%; width: 1200px; height: 1200px; margin: -600px 0 0 -600px;
+  background: radial-gradient(circle, rgba(229, 9, 20, .34) 0%, rgba(229, 9, 20, .13) 34%, rgba(229, 9, 20, 0) 66%);
+  -webkit-animation: ntsBreathe 3.4s ease-in-out infinite; animation: ntsBreathe 3.4s ease-in-out infinite;
+}
+.nts-orb-b {
+  left: -260px; top: -300px; width: 980px; height: 980px;
+  background: radial-gradient(circle, rgba(229, 9, 20, .22) 0%, rgba(229, 9, 20, 0) 64%);
+  -webkit-animation: ntsDrift 11s ease-in-out infinite alternate; animation: ntsDrift 11s ease-in-out infinite alternate;
+}
+.nts-orb-c {
+  right: -320px; bottom: -420px; width: 1100px; height: 1100px;
+  background: radial-gradient(circle, rgba(160, 14, 28, .36) 0%, rgba(120, 10, 22, .12) 40%, rgba(120, 10, 22, 0) 66%);
+  -webkit-animation: ntsDrift2 13s ease-in-out infinite alternate; animation: ntsDrift2 13s ease-in-out infinite alternate;
+}
+
+.nts-core {
+  position: relative; z-index: 2; margin-top: -24px;
+  display: -webkit-flex; display: flex; -webkit-flex-direction: column; flex-direction: column; -webkit-align-items: center; align-items: center;
+}
+.nts-logo-wrap {
+  position: relative; display: block; line-height: 0;
+  -webkit-animation: ntsLogoIn 1.05s cubic-bezier(.16, .84, .3, 1) both, ntsFloat 5.2s ease-in-out 1.15s infinite;
+  animation: ntsLogoIn 1.05s cubic-bezier(.16, .84, .3, 1) both, ntsFloat 5.2s ease-in-out 1.15s infinite;
+}
+.nts-logo {
+  display: block; height: 236px; width: auto; max-width: 1400px;
+  -webkit-animation: ntsGlow 3.4s ease-in-out 1.1s infinite; animation: ntsGlow 3.4s ease-in-out 1.1s infinite;
+}
+.nts-sheen {
+  position: absolute; top: 0; right: 0; bottom: 0; left: 0; pointer-events: none; opacity: .85;
+  background: linear-gradient(105deg, rgba(255, 255, 255, 0) 40%, rgba(255, 255, 255, .62) 50%, rgba(255, 255, 255, 0) 60%);
+  background-size: 260% 100%; background-repeat: no-repeat; background-position: 96% 0;
+  -webkit-mask: url(../img/ntmax-logo.png) center / contain no-repeat; mask: url(../img/ntmax-logo.png) center / contain no-repeat;
+  -webkit-animation: ntsSheen 2.8s cubic-bezier(.4, .1, .3, 1) 1.05s infinite; animation: ntsSheen 2.8s cubic-bezier(.4, .1, .3, 1) 1.05s infinite;
+}
+.nts-tag {
+  margin: 40px 0 0; opacity: 0;
+  font: 600 23px/1.3 "Figtree", "SamsungOne", -apple-system, "Segoe UI", Roboto, Ubuntu, Cantarell, "Noto Sans", sans-serif;
+  letter-spacing: .34em; text-indent: .34em; text-transform: uppercase; color: #B9B9C2;
+  -webkit-animation: ntsUp .8s cubic-bezier(.2, .7, .2, 1) .5s both; animation: ntsUp .8s cubic-bezier(.2, .7, .2, 1) .5s both;
+}
+.nts-bar {
+  margin-top: 46px; width: 320px; height: 4px; border-radius: 99px; overflow: hidden;
+  background: rgba(255, 255, 255, .09); opacity: 0;
+  -webkit-animation: ntsFade .6s ease .8s both; animation: ntsFade .6s ease .8s both;
+}
+.nts-bar i {
+  display: block; width: 46%; height: 100%; border-radius: 99px;
+  background: linear-gradient(90deg, rgba(229, 9, 20, 0), #E50914 38%, #FF838B 58%, rgba(229, 9, 20, 0));
+  -webkit-animation: ntsBar 1.35s cubic-bezier(.5, .05, .4, 1) infinite; animation: ntsBar 1.35s cubic-bezier(.5, .05, .4, 1) infinite;
+}
+
+@-webkit-keyframes ntsLogoIn {
+  from { opacity: 0; -webkit-transform: translateY(22px) scale(.86); -webkit-filter: blur(12px); }
+  to { opacity: 1; -webkit-transform: none; -webkit-filter: blur(0); }
+}
+@keyframes ntsLogoIn {
+  from { opacity: 0; transform: translateY(22px) scale(.86); filter: blur(12px); }
+  to { opacity: 1; transform: none; filter: blur(0); }
+}
+@-webkit-keyframes ntsFloat { 0%, 100% { -webkit-transform: translateY(0); } 50% { -webkit-transform: translateY(-10px); } }
+@keyframes ntsFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@-webkit-keyframes ntsGlow {
+  0%, 100% { -webkit-filter: drop-shadow(0 12px 46px rgba(229, 9, 20, .42)); }
+  50% { -webkit-filter: drop-shadow(0 16px 74px rgba(229, 9, 20, .72)); }
+}
+@keyframes ntsGlow {
+  0%, 100% { filter: drop-shadow(0 12px 46px rgba(229, 9, 20, .42)); }
+  50% { filter: drop-shadow(0 16px 74px rgba(229, 9, 20, .72)); }
+}
+@-webkit-keyframes ntsSheen { 0% { background-position: 96% 0; } 62%, 100% { background-position: 4% 0; } }
+@keyframes ntsSheen { 0% { background-position: 96% 0; } 62%, 100% { background-position: 4% 0; } }
+@-webkit-keyframes ntsUp { from { opacity: 0; -webkit-transform: translateY(14px); } to { opacity: 1; -webkit-transform: none; } }
+@keyframes ntsUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@-webkit-keyframes ntsFade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes ntsFade { from { opacity: 0; } to { opacity: 1; } }
+@-webkit-keyframes ntsBar { 0% { -webkit-transform: translateX(-115%); } 100% { -webkit-transform: translateX(240%); } }
+@keyframes ntsBar { 0% { transform: translateX(-115%); } 100% { transform: translateX(240%); } }
+@-webkit-keyframes ntsBreathe { 0%, 100% { opacity: .75; -webkit-transform: scale(.94); } 50% { opacity: 1; -webkit-transform: scale(1.05); } }
+@keyframes ntsBreathe { 0%, 100% { opacity: .75; transform: scale(.94); } 50% { opacity: 1; transform: scale(1.05); } }
+@-webkit-keyframes ntsDrift { from { -webkit-transform: translate(-40px, -30px); } to { -webkit-transform: translate(120px, 90px); } }
+@keyframes ntsDrift { from { transform: translate(-40px, -30px); } to { transform: translate(120px, 90px); } }
+@-webkit-keyframes ntsDrift2 { from { -webkit-transform: translate(60px, 40px); } to { -webkit-transform: translate(-90px, -70px); } }
+@keyframes ntsDrift2 { from { transform: translate(60px, 40px); } to { transform: translate(-90px, -70px); } }

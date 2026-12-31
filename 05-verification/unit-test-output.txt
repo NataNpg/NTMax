@@ -1,0 +1,85 @@
+PASS parses 4 entries
+PASS entry 0 fields
+PASS entry 1 (EXTVLCOPT skipped)
+PASS entry 2 fallback name + EXTGRP
+PASS entry 3 accented name
+PASS rejects non-m3u
+PASS detects hls media playlist
+PASS normalizeUrl adds http
+PASS normalizeUrl keeps http / rejects garbage
+PASS handleInput raw m3u -> list
+PASS handleInput empty -> msg
+PASS handleInput garbage -> msg
+PASS handleInput base64 m3u -> list
+PASS handleInput url -> list com titulo do host/arquivo
+PASS url html -> erro de pagina
+PASS url hls stream -> erro de canal
+PASS url 404 -> erro HTTP
+PASS url network -> erro de rede
+PASS url timeout -> erro de tempo (180s)
+PASS 2 canais ao vivo (grupo "CANAIS | Filmes" com .ts fica ao vivo)
+PASS canal campos
+PASS canal grupo/numero
+PASS 2 filmes
+PASS filme titulo limpo + ano
+PASS filme [Dublado] limpo
+PASS 4 series: Breaking Bad + Dexter + Death Note + Twin Peaks
+PASS serie Breaking Bad agrupada
+PASS Breaking Bad: 3 episodios em 2 temporadas
+PASS ep 1 campos
+PASS ep ordenado por temporada
+PASS serie campos base
+PASS T01 Ep. 03 -> T1 E3
+PASS 1x05 -> T1 E5
+PASS Episódio 04 -> T1 E4
+PASS episodios duplicados: ids unicos
+PASS matchEpisode casos
+PASS cleanTitle
+PASS add raw list
+PASS lista salva no localStorage
+PASS mesmo conteudo qr -> dedupe
+PASS url nova lista
+PASS url com barra final -> dedupe
+PASS hostOf/titleOfUrl
+PASS me() com listas
+PASS titulos das listas
+PASS API.channels da lista do QR = 2 canais (grupo Filmes com /s/3 e /s/acao vira filme)
+PASS API.movies=2 (grupo Filmes) e series=0
+PASS termsGet version = termsVersion
+PASS brand/trending neutros
+PASS epg/epgDay neutros
+PASS API.profiles rejeita (perfis locais)
+PASS API.episodes id invalido rejeita
+PASS API le do catalogo da lista ativa
+PASS API.episodes da serie
+PASS listRefresh busca de novo e atualiza catalogo
+PASS listRefresh erro HTTP propaga
+PASS listRemove com outras listas -> ok
+PASS listRemove da ultima -> signed_out
+PASS lista grande inteira em memoria
+PASS as duas listas continuam disponiveis (1 em disco, 1 em memoria)
+PASS conteudo integral preservado (sem corte)
+PASS catalogo com 3000 canais completo
+PASS lista grande por link: inteira em memoria (sem corte)
+PASS armazenamento guarda so o link (metaOnly), sem o texto da lista
+PASS sessao atual enxerga a lista inteira da memoria (sem duplicar)
+PASS ao reabrir, a lista que so tinha link fica pendente de baixar
+PASS ao reabrir, a lista aparece (so com o link) antes de baixar
+PASS hidratacao baixa o link e restaura a lista inteira
+PASS depois de hidratar nao sobra pendencia nem metaOnly
+PASS depois de hidratar, avisa o app para recarregar
+PASS sem pendencias, hidratacao nao faz nada
+PASS falha de rede na hidratacao mantem o link guardado para tentar de novo
+PASS nova tentativa de hidratacao funciona
+PASS sem intencao pendente no comeco
+PASS cada intencao gera um nonce proprio
+PASS clear com nonce antigo nao apaga a intencao mais nova
+PASS clear com o nonce atual apaga
+PASS intencao xtream sem senha e ignorada
+PASS recarga: intencao continua guardada fora da lista
+PASS recarga: nada foi salvo como lista ainda
+PASS retomada reabre o mesmo download (attach)
+PASS download retomado termina e salva a lista
+PASS depois de terminar, a intencao pendente e apagada
+
+TODOS OS TESTES PASSARAM

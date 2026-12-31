@@ -1,0 +1,56 @@
+  console> [NTMax] adapter ready
+  console> [NTMax] screen login
+  console> [NTMax] camera: requesting
+  console> [NTMax] keyboard bridge installed
+  console> [NTMax] camera: first request failed NotFoundError
+  console> [NTMax] camera: error NotFoundError Requested device not found
+  console> [NTMax] tv: camera ausente, ativando envio pelo celular
+  console> [NTMax] tv: bridge unavailable 
+~741ms: {"present":true,"opacity":"1","out":false,"logoRect":[574,298,451,191],"logoLoaded":true}
+PASS splash aparece ao abrir o app
+PASS logo ntmax-logo.png carregou na abertura
+PASS fundo escuro da abertura (#070709): rgb(7, 7, 9)
+PASS splash cobre a tela inteira: [0,0,1600,900] viewport [1600,900]
+PASS splash fica por cima de tudo (z-index 9000)
+PASS splash nao bloqueia toque/clique (pointer-events none)
+PASS tela de login ja foi renderizada por baixo do splash
+PASS animacao de entrada do logo ativa: ntsLogoIn, ntsFloat
+PASS brilho pulsante do logo ativo: ntsGlow
+PASS animacao da frase ativa: ntsUp
+PASS barra de progresso animada: ntsBar
+PASS luzes de fundo animadas: ntsBreathe
+PASS mascara do brilho usa o logo: url("http://127.0.0.1:64884/img/ntmax-logo.png")
+PASS frase da abertura presente: Canais · Filmes · Séries · Ao vivo
+~2247ms: {"present":true,"out":false,"opacity":"1","logoRect":[568,291,465,197]}
+PASS splash ainda em exibicao ~2247 ms de pagina
+PASS splash em exibicao ou iniciando a saida ~2494 ms
+  console> [NTMax] splash off
+splash removido do HTML em ~3044 ms de pagina
+tempos da abertura (ms de pagina): {"outAt":2296.2999999998137,"goneAt":2979.2000000001863,"seen":true}
+PASS abertura so comeca a sair depois de pelo menos 2s (inicio da saida em 2296 ms)
+PASS transicao de saida suave (durou 683 ms)
+PASS splash nao demora para sair quando o app esta pronto (3044 ms)
+depois: {"present":false,"screenText":"09:39 CONECTAR SUA LISTA Já tem sua lista? Cole o link da lista M3U, leia o QR Code ou use"}
+PASS splash sai e e removido do HTML
+PASS tela de login aparece depois da abertura
+  console> [NTMax] input len=35 kind=url
+  console> [NTMax] fetch start http://127.0.0.1:64884/td/lista.m3u
+  console> [NTMax] fetch progress loaded=906
+  console> [NTMax] fetch done status=200 bytes=903 ms=12
+  console> [NTMax] list added id=lmybjw0v7gqx existed=false bytes=902 persisted=true
+  console> [NTMax] list ready id=lmybjw0v7gqx existed=false count=8 persisted=true
+  console> [NTMax] catalog built channels=3 movies=2 series=1
+token salvo no navegador: true
+  console> [NTMax] adapter ready
+  console> [NTMax] catalog built channels=3 movies=2 series=1
+  console> [NTMax] keyboard bridge installed
+retorno ~651ms: {"present":true,"out":false,"screenHasBoot":false,"screenKids":1,"screenText":"LANÇAMENTO Filme 2020 Filmes FILME TESTE UM ▶ Assistir ☆ Favoritar Lançamentos F"}
+PASS splash aparece tambem ao reabrir o app com lista salva
+  console> [NTMax] splash off
+retorno: splash removido em ~2976 ms de pagina; screenHasBoot=false kids=1 texto="LANÇAMENTO Filme 2020 Filmes FILME TESTE UM ▶ Assistir ☆ Favoritar Lançamentos F"
+PASS splash sai sozinho no retorno com token salvo
+PASS quando o splash sai, a tela real (nao o boot) ja esta na frente
+tempos do retorno (ms de pagina): {"outAt":2170.0999999996275,"goneAt":2851.2000000001863,"seen":true}
+PASS no retorno a abertura tambem fica pelo menos 2s (inicio da saida em 2170 ms)
+PASS tempo total do retorno dentro do esperado (2976 ms)
+TODOS OS PASSOS PASSARAM

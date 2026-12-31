@@ -1,0 +1,61 @@
+PASS detectXtream: player_api.php?username=&password=
+PASS detectXtream: get.php (link m3u_plus do Xtream)
+PASS detectXtream: link /live/user/pass/id.ts decodificado
+PASS detectXtream: link /movie/user/pass/id.mp4
+PASS detectXtream: link /series/user/pass/id.mkv
+PASS detectXtream: link M3U comum nao e Xtream
+PASS detectXtream: .m3u com query parcial nao e Xtream
+PASS normXtreamBase: adiciona http e tira barra final
+PASS normXtreamBase: mantem https e caminho, tira player_api.php/query
+PASS normXtreamBase: tira get.php
+PASS normXtreamBase: tira xmltv.php
+PASS normXtreamBase: localhost permitido
+PASS normXtreamBase: rejeita protocolo/host invalido
+PASS runLoad(get.php) vira lista Xtream (2 canais + 2 filmes + 1 serie = 5)
+PASS lista Xtream salva com base/usuario/senha/host
+PASS registro Xtream nao guarda raw nem url
+PASS counts channels=2 movies=2 series=1
+PASS metaOf/buildMe usam o titulo Xtream
+PASS canal 101 mapeado como o DevCat (numero 101, categoria sem prefixo)
+PASS stream do canal e campos now/next/progress
+PASS canal sem categoria vira Outros / gi 100000
+PASS filme 501: ano do nome vence, titulo limpo, categoria sem prefixo
+PASS filme 501: stream/plot/added/poster
+PASS filme 502: sem ano, extensao padrao mp4, added 0
+PASS serie 900 mapeada (id s900, nome/titulo/ano/categoria)
+PASS serie 900: poster/plot/added e episodios vazios (carrega depois)
+PASS _xt completo {api, base, user, pass, id}
+PASS logs nao expoem usuario/senha Xtream
+PASS log catalog built channels=2 movies=2 series=1
+PASS log devcat source xtream host
+PASS DevCat.used() true depois de montar o catalogo Xtream
+PASS DevCat.restore recebeu a fonte com api/base/user/pass
+PASS DevCat.srcOf reconhece o stream do filme
+PASS DevCat.episodes carrega 3 episodios / 2 temporadas
+PASS episodios ordenados por temporada/numero e titulo Episódio N
+PASS stream dos episodios com usuario/senha/extensao (Creds.url restaura o que Creds.all selou)
+PASS _xi.info/_xi.episodes preenchidos e plot da serie preservado (nao sobrescreve plot existente)
+PASS API.info(series, item) usa DevCat.info e devolve info + episodios
+PASS API.info(movie, item) usa DevCat.info (get_vod_info)
+PASS API.listRefresh no Xtream busca de novo e atualiza a lista
+PASS API.me mantem a lista Xtream
+PASS remover a ultima lista Xtream faz signed_out e limpa o DevCat
+PASS auth 0 -> usuario/senha incorretos
+PASS status Expired -> conta inativa
+PASS status Banned -> conta inativa
+PASS user_info [] -> credenciais incorretas
+PASS json sem user_info -> nao e Xtream
+PASS html no login -> nao e Xtream
+PASS HTTP 500 no login -> erro 500
+PASS falha de rede -> mensagem de conexao
+PASS timeout -> servidor demorou
+PASS conta vazia -> nenhum item encontrado
+PASS log registra input kind=xtream
+PASS calibracao do teste de quota: registro completo (330) > quota (297) > metaOnly (265)
+PASS quota pequena: lista Xtream fica so na memoria (persisted=false)
+PASS sobra no storage o metaOnly do Xtream (base/user/pass)
+PASS ao reabrir, a lista Xtream metaOnly entra na hidratacao
+PASS buildMe mostra a lista Xtream pendente
+PASS lista M3U comum continua no caminho M3U (404 do XHR falso)
+
+TODOS OS TESTES PASSARAM

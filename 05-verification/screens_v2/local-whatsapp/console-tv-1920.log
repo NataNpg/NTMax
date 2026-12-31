@@ -1,0 +1,19 @@
+error: Failed to load resource: net::ERR_FAILED
+error: Failed to load resource: the server responded with a status of 404 (Not Found)
+log: [NTMax] adapter ready
+log: [NTMax] screen login
+log: [NTMax] camera: requesting
+log: [NTMax] keyboard bridge installed
+verbose: [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+log: [NTMax] camera: first request failed NotFoundError
+log: [NTMax] camera: error NotFoundError Requested device not found
+log: [NTMax] tv: camera ausente, ativando envio pelo celular
+log: [NTMax] tv: bridge unavailable 
+log: [NTMax] splash off
+log: [NTMax] input len=35 kind=url
+log: [NTMax] fetch start http://127.0.0.1:63010/td/lista.m3u
+log: [NTMax] fetch progress loaded=906
+log: [NTMax] fetch done status=200 bytes=903 ms=11
+log: [NTMax] list added id=lmybjs6x5sr9 existed=false bytes=902 persisted=true
+log: [NTMax] list ready id=lmybjs6x5sr9 existed=false count=8 persisted=true
+log: [NTMax] catalog built channels=3 movies=2 series=1

@@ -1,0 +1,26 @@
+== emulador NT_TV23 (Android 6.0 / API 23, android-tv, x86) — serial emulator-5556 ==
+teste: 2026-12-29 20:11:49  apk: 150589991 bytes  sha256: d49324086d9c0af6428c9ed6af56cbc6cb1cf8fc5270f0c57c319ffced1b06d0
+boot_completed detectado em: 20:11:52
+android: 6.0  sdk: 23  abi: x86
+== instalacao ==
+04-build/out/NTMax-0.7.3.apk: 1 file pushed, 0 skipped. 23.9 MB/s (150589991 bytes in 6.008s)
+Performing Push Install
+	pkg: /data/local/tmp/NTMax-0.7.3.apk
+Failure [INSTALL_FAILED_NO_MATCHING_ABIS]
+== pacote instalado ==
+== abrir ==
+Starting: Intent { cmp=com.ntmax.tv/br.com.comboflix.tv.MainActivity }
+Error type 3
+Error: Activity class {com.ntmax.tv/br.com.comboflix.tv.MainActivity} does not exist.
+screenshot 01: 1831814 bytes
+screenshot 02: 1831805 bytes
+== top activity ==
+    mResumedActivity: ActivityRecord{3d0fab6 u0 com.google.android.leanbacklauncher/.MainActivity t1}
+  mFocusedActivity: ActivityRecord{3d0fab6 u0 com.google.android.leanbacklauncher/.MainActivity t1}
+== logcat NTMax / crash ==
+12-29 23:12:14.440  2936  2936 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-29 23:12:14.446  2936  2936 D AndroidRuntime: CheckJNI is OFF
+12-29 23:12:14.525  2936  2936 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-29 23:12:14.551  1851  2297 I ActivityManager: START u0 {flg=0x10000000 cmp=com.ntmax.tv/br.com.comboflix.tv.MainActivity} from uid 0 on display 0
+12-29 23:12:14.555  2936  2936 D AndroidRuntime: Shutting down VM
+fim: 20:12:38

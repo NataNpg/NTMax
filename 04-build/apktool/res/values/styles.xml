@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ntmax_boot_bg">#070709</color>
+    <style name="NTMaxTheme" parent="@android:style/Theme.NoTitleBar.Fullscreen">
+        <item name="android:windowBackground">@color/ntmax_boot_bg</item>
+        <item name="android:colorBackground">@color/ntmax_boot_bg</item>
+        <item name="android:windowSplashScreenBackground">@color/ntmax_boot_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/ntmax_boot_bg</item>
+        <item name="android:windowSplashScreenAnimationDuration">420</item>
+    </style>
+</resources>

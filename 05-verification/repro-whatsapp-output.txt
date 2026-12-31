@@ -1,0 +1,77 @@
+=== tv-1920 (escala 1/1.0000) ===
+  accMain {"x":96,"y":262,"w":1728,"h":778,"bottom":1040,"right":1824} accSum {"x":96,"y":262,"w":560,"h":486.8,"bottom":748.8,"right":656} accOpts {"x":704,"y":262,"w":1120,"h":780.6,"bottom":1042.6,"right":1824} wa {"x":96,"y":770.8,"w":560,"h":236,"bottom":1006.8,"right":656}
+  grupos [{"h":"Lista","n":3},{"h":"Perfil","n":2},{"h":"Segurança e reprodução","n":2},{"h":"App","n":1}] opts 8 class acc-opts
+  QR "https://wa.me/5542998040495?text=Quero%20solicitar%20minha%20lista%20do%20NTMax" texto "Solicitar lista pelo WhatsApp" "(42) 99804-0495"
+PASS tv-1920: tela Configuracoes renderizada (acc-main/acc-sum/acc-opts)
+PASS tv-1920: 1 coluna esquerda, 1 cartao, 1 assinatura, 1 QR no DOM
+PASS tv-1920: coluna esquerda = [assinatura, cartao WhatsApp] (cartao embaixo da assinatura)
+PASS tv-1920: acc-main igual ao original (96/262/1728/778 escalado)
+PASS tv-1920: cartao da assinatura igual ao original (560x487 escalado, sem encolher)
+PASS tv-1920: coluna de opcoes igual ao original (x 704, w 1120 escalados)
+PASS tv-1920: grupos de opcoes intactos (Lista:3, Perfil:2, Segurança e reprodução:2, App:1)
+PASS tv-1920: 8 botoes de opcao (contagem original) = 8
+PASS tv-1920: assinatura continua com conteudo (AssinaturaAtivoVálido sem data de vencim…)
+PASS tv-1920: cartao e um link <a>
+PASS tv-1920: cartao alinhado a coluna esquerda (mesma largura da assinatura 560px)
+PASS tv-1920: cartao abaixo da assinatura com folga (22px)
+PASS tv-1920: cartao cabe dentro do acc-main (1006.8 <= 1040)
+PASS tv-1920: cartao nao invade a coluna de opcoes (656 <= 704)
+PASS tv-1920: altura do cartao ~236px (236)
+PASS tv-1920: quadrado branco do QR dentro do cartao (196px)
+PASS tv-1920: pagina sem rolagem (scrollHeight 1080 = 1080)
+PASS tv-1920: rotulo "Pedir uma lista"
+PASS tv-1920: titulo "Solicitar lista pelo WhatsApp"
+PASS tv-1920: instrucao curta do QR (Aponte a câmera do celular para o QR Code e fale com a gente)
+PASS tv-1920: numero visivel (42) 99804-0495
+PASS tv-1920: href = https://wa.me/5542998040495?text=Quero%20solicitar%20minha%20lista%20do%20NTMax
+PASS tv-1920: target=_blank rel=noopener
+PASS tv-1920: aria-label com o numero
+PASS tv-1920: imagem do QR carregada (data URL GIF, 180x180)
+PASS tv-1920: alt do QR presente
+PASS tv-1920: jsQR decodifica o QR = https://wa.me/5542998040495?text=Quero%20solicitar%20minha%20lista%20do%20NTMax
+PASS tv-1920: apos re-render continua 1 cartao na coluna esquerda
+PASS tv-1920: apos re-render layout do cartao mantido
+PASS tv-1920: apos re-render QR continua legivel
+PASS tv-1920: no app da TV (NtLink) clicar no cartao nao abre WhatsApp nem sai do app
+PASS tv-1920: nenhum erro "wa:" no console
+PASS tv-1920: adaptador carregado no console
+=== web-1600 (escala 1/1.2000) ===
+  accMain {"x":80,"y":218.3,"w":1440,"h":648.3,"bottom":866.7,"right":1520} accSum {"x":80,"y":218.3,"w":466.7,"h":405.7,"bottom":624,"right":546.7} accOpts {"x":586.7,"y":218.3,"w":933.3,"h":650.5,"bottom":868.8,"right":1520} wa {"x":80,"y":642.3,"w":466.7,"h":196.7,"bottom":839,"right":546.7}
+  grupos [{"h":"Lista","n":3},{"h":"Perfil","n":2},{"h":"Segurança e reprodução","n":2},{"h":"App","n":1}] opts 8 class acc-opts
+  QR "https://wa.me/5542998040495?text=Quero%20solicitar%20minha%20lista%20do%20NTMax" texto "Solicitar lista pelo WhatsApp" "(42) 99804-0495"
+PASS web-1600: tela Configuracoes renderizada (acc-main/acc-sum/acc-opts)
+PASS web-1600: 1 coluna esquerda, 1 cartao, 1 assinatura, 1 QR no DOM
+PASS web-1600: coluna esquerda = [assinatura, cartao WhatsApp] (cartao embaixo da assinatura)
+PASS web-1600: acc-main igual ao original (96/262/1728/778 escalado)
+PASS web-1600: cartao da assinatura igual ao original (560x487 escalado, sem encolher)
+PASS web-1600: coluna de opcoes igual ao original (x 704, w 1120 escalados)
+PASS web-1600: grupos de opcoes intactos (Lista:3, Perfil:2, Segurança e reprodução:2, App:1)
+PASS web-1600: 8 botoes de opcao (contagem original) = 8
+PASS web-1600: assinatura continua com conteudo (AssinaturaAtivoVálido sem data de vencim…)
+PASS web-1600: cartao e um link <a>
+PASS web-1600: cartao alinhado a coluna esquerda (mesma largura da assinatura 466.7px)
+PASS web-1600: cartao abaixo da assinatura com folga (18.3px)
+PASS web-1600: cartao cabe dentro do acc-main (839 <= 866.7)
+PASS web-1600: cartao nao invade a coluna de opcoes (546.7 <= 586.7)
+PASS web-1600: altura do cartao ~236px (196.7)
+PASS web-1600: quadrado branco do QR dentro do cartao (163.3px)
+PASS web-1600: pagina sem rolagem (scrollHeight 900 = 900)
+PASS web-1600: rotulo "Pedir uma lista"
+PASS web-1600: titulo "Solicitar lista pelo WhatsApp"
+PASS web-1600: instrucao curta do QR (Aponte a câmera do celular para o QR Code e fale com a gente)
+PASS web-1600: numero visivel (42) 99804-0495
+PASS web-1600: href = https://wa.me/5542998040495?text=Quero%20solicitar%20minha%20lista%20do%20NTMax
+PASS web-1600: target=_blank rel=noopener
+PASS web-1600: aria-label com o numero
+PASS web-1600: imagem do QR carregada (data URL GIF, 180x180)
+PASS web-1600: alt do QR presente
+PASS web-1600: jsQR decodifica o QR = https://wa.me/5542998040495?text=Quero%20solicitar%20minha%20lista%20do%20NTMax
+PASS web-1600: apos re-render continua 1 cartao na coluna esquerda
+PASS web-1600: apos re-render layout do cartao mantido
+PASS web-1600: apos re-render QR continua legivel
+PASS web-1600: no app da TV (NtLink) clicar no cartao nao abre WhatsApp nem sai do app
+PASS web-1600: nenhum erro "wa:" no console
+PASS web-1600: adaptador carregado no console
+
+TODOS OS PASSOS PASSARAM (66 PASS / 0 FAIL)
+C:\Users\djnat\Documents\Qoder\2026-12-27\55f66d27\clones\ntmax\05-verification\screens_v2\local-whatsapp

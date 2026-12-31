@@ -1,0 +1,101 @@
+== emulador NTG_Test (x86_64, API 37, google_apis) ==
+abilist: x86_64,arm64-v8a
+android: 17 (sdk 37)
+Tue Dec 29 19:58:17     2026
+== instalacao ==
+Performing Incremental Install
+Performing Streamed Install
+Success
+== pacote instalado ==
+    codePath=/data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw==
+    primaryCpuAbi=x86_64
+    secondaryCpuAbi=null
+    versionCode=703 minSdk=32 targetSdk=36
+    versionName=0.7.3
+== abrir ==
+Starting: Intent { cmp=com.ntmax.tv/br.com.comboflix.tv.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity
+TotalTime: 9915
+WaitTime: 10217
+Complete
+== top activity ==
+    topResumedActivity=ActivityRecord{94699773 u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity t17}
+  ResumedActivity: ActivityRecord{94699773 u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity t17}
+== processo ==
+3843
+== logcat do app / crash ==
+12-29 22:58:22.258 D/nativeloader( 1774): Load libgeller_jni_lib_split.so using class loader ns product-clns-9 (caller=/product/priv-app/Velvet/Velvet.apk!classes2.dex): dlopen failed: library "libgeller_jni_lib_split.so" not found
+12-29 22:58:27.641 I/Blockstore( 1956): [DataStoreImpl] Clearing Blockstore Data for package com.ntmax.tv [CONTEXT service_id=258 ]
+12-29 22:58:27.649 I/ProximityAuth( 2176): [RecentAppsMediator] Package added: (user=UserHandle{0}) com.ntmax.tv
+12-29 22:58:27.858 I/FontLog ( 2176): Package com.ntmax.tv has no metadata [CONTEXT service_id=132 ]
+12-29 22:58:27.962 I/NearbyDiscovery( 1956): processGrantSlicePermission: com.ntmax.tv [CONTEXT service_id=265 ]
+12-29 22:58:38.648 I/ArtService(  676): Adjusting the compiler filter for 'base.apk' of package 'com.ntmax.tv' from 'speed-profile' to 'verify' because there is no valid profile
+12-29 22:58:38.649 I/artd    ( 3120): GetBestInfo: /data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw==/base.apk has no usable artifacts
+12-29 22:58:38.667 I/artd    ( 3120): Running dex2oat: /apex/com.android.art/bin/art_exec --drop-capabilities --set-task-profile=Dex2OatBootComplete --set-priority=background --keep-fds=6:7:8:9 -- /apex/com.android.art/bin/dex2oat64 --zip-fd=6 --zip-location=/data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw==/base.apk --oat-fd=7 --oat-location=/data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw==/oat/x86_64/base.odex --output-vdex-fd=8 --swap-fd=9 --class-loader-context=PCL[] --classpath-dir=/data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw== --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=verify --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --assume-value=Landroid/os/Build$VERSION;->SDK_INT:37 --no-allow-profile-code --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-name:com.ntmax.tv,app-version-name:0.7.3,app-version-code:703,art-version:370546200
+12-29 22:58:38.667 I/artd    ( 3120): Opened FDs: 6:/data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw==/base.apk 7:/data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw==/oat/x86_64/base.odex.BU2vR8.tmp 8:/data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw==/oat/x86_64/base.vdex.RyMxCh.tmp 9:/data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw==/oat/x86_64/base.odex.swap.bwu1ew.tmp 
+12-29 22:58:38.785 W/dex2oat64( 3803): /apex/com.android.art/bin/dex2oat64 --zip-fd=6 --zip-location=/data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw==/base.apk --oat-fd=7 --oat-location=/data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw==/oat/x86_64/base.odex --output-vdex-fd=8 --swap-fd=9 --class-loader-context=PCL[] --classpath-dir=/data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw== --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=verify --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:36 --runtime-arg -Xhidden-api-policy:enabled --assume-value=Landroid/os/Build$VERSION;->SDK_INT:37 --no-allow-profile-code --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-name:com.ntmax.tv,app-version-name:0.7.3,app-version-code:703,art-version:370546200
+12-29 22:58:38.785 I/dex2oat64( 3803): /apex/com.android.art/bin/dex2oat64 --output-vdex-fd=8 --class-loader-context=PCL[] --classpath-dir=/data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw== --compiler-filter=verify --compilation-reason=install --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --assume-value=Landroid/os/Build$VERSION;->SDK_INT:37 --no-allow-profile-code --comments=app-name:com.ntmax.tv,app-version-name:0.7.3,app-version-code:703,art-version:370546200
+12-29 22:58:39.662 I/ArtService(  676): Dexopt result: [packageName = com.ntmax.tv] DexContainerFileDexoptResult{dexContainerFile=/data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw==/base.apk, primaryAbi=true, abi=x86_64, actualCompilerFilter=verify, status=PERFORMED, dex2oatWallTimeMillis=992, dex2oatCpuTimeMillis=510, sizeBytes=190252, sizeBeforeBytes=0, extendedStatusFlags=[]}
+12-29 22:58:39.668 W/CorePackageUpdate(  676): Package com.ntmax.tv no process with activities in it.
+12-29 22:58:39.668 I/ActivityManager(  676): Force stopping com.ntmax.tv appid=10235 user=-1: killDueToPackageUpdate
+12-29 22:58:39.669 I/AppsFilter(  676): interaction: PackageSetting{f4cbdde app.ntg.android/10234} -> PackageSetting{842f40d com.ntmax.tv/10235} BLOCKED
+12-29 22:58:39.670 I/AppsFilter(  676): interaction: PackageSetting{df26e3a com.android.microdroid.empty_payload/10229} -> PackageSetting{842f40d com.ntmax.tv/10235} BLOCKED
+12-29 22:58:39.670 I/AppsFilter(  676): interaction: PackageSetting{f4cbdde app.ntg.android/10234} -> PackageSetting{5b079bf com.ntmax.tv/10235} BLOCKED
+12-29 22:58:39.671 I/AppsFilter(  676): interaction: PackageSetting{df26e3a com.android.microdroid.empty_payload/10229} -> PackageSetting{5b079bf com.ntmax.tv/10235} BLOCKED
+12-29 22:58:39.674 I/PackageManager(  676): Update package com.ntmax.tv code path from /data/app/~~hJh9X3YrmEsnvNNYKTSUzw==/com.ntmax.tv-pWWLHKP6bnbixrnCfuUrvA== to /data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw==; Retain data and using new
+12-29 22:58:40.711 I/PackageManager(  676): installation completed for package:com.ntmax.tv. Final code path: /data/app/~~KeY2xq_c9kGoaLm2pkEKTg==/com.ntmax.tv-ToFDZZB5tWYBUUa8i9vgGw==
+12-29 22:58:40.711 I/AppsFilter(  676): interaction: PackageSetting{7dcc179 app.ntg.android/10234} -> PackageSetting{8876ebe com.ntmax.tv/10235} BLOCKED
+12-29 22:58:40.711 I/AppsFilter(  676): interaction: PackageSetting{a5c3b1f com.android.microdroid.empty_payload/10229} -> PackageSetting{8876ebe com.ntmax.tv/10235} BLOCKED
+12-29 22:58:40.768 I/ActivityManager(  676): Force stopping com.ntmax.tv appid=10235 user=0: pkg removed
+12-29 22:58:40.904 I/Telecom (  676): CarModeTracker: Package com.ntmax.tv is not tracked.: SSH.oR@AIE🔒
+12-29 22:58:40.923 D/ShortcutService(  676): replacing package: com.ntmax.tv userId=0
+12-29 22:58:40.932 I/SdkSandboxManager(  676): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10235, mPackageName='com.ntmax.tv, mAppProcessToken='null'}
+12-29 22:58:40.941 I/SatelliteAppTracker( 2179): onPackageUpdateFinished : com.ntmax.tv
+12-29 22:58:40.941 I/SatelliteAppTracker( 2179): onPackageModified : com.ntmax.tv
+12-29 22:58:40.942 V/MessagingReadRestrictionAllowlistMonitor( 2179): onBroadcastReceived: No AppOp changes for package: com.ntmax.tv
+12-29 22:58:40.942 D/CarrierSvcBindHelper( 2179): onPackageUpdateFinished: com.ntmax.tv
+12-29 22:58:40.947 D/CarrierSvcBindHelper( 2179): onPackageModified: com.ntmax.tv
+12-29 22:58:40.950 D/AS.AudioService(  676): received android.intent.action.PACKAGE_ADDED replacing: true archival: false for package com.ntmax.tv with uid 10235
+12-29 22:58:40.970 W/AlarmManager(  676): Package com.ntmax.tv, uid 10235 lost permission to set exact alarms!
+12-29 22:58:41.014 D/ImsResolver( 2179): maybeAddedImsService, packageName: com.ntmax.tv
+12-29 22:58:41.014 V/ImsResolver( 2179): searchForImsServices: package=com.ntmax.tv, users=[UserHandle{0}]
+12-29 22:58:41.014 V/ImsResolver( 2179): searchForImsServices: package=com.ntmax.tv, users=[UserHandle{0}]
+12-29 22:58:41.027 W/VvmPkgInstalledRcvr( 2179): carrierVvmPkgAdded: carrier vvm packages doesn't contain com.ntmax.tv
+12-29 22:58:41.027 I/BackupManagerService(  676): No delayed restore requests for the given dependency: com.ntmax.tv
+12-29 22:58:41.038 I/SafetyLabelChangedBroadcastReceiver( 1275): received broadcast packageName: com.ntmax.tv, current user: UserHandle{0}, packageChangeEvent: UPDATE, intent user: UserHandle{0}
+12-29 22:58:41.035 D/AS.AudioService(  676): received android.intent.action.PACKAGE_REPLACED replacing: true archival: false for package com.ntmax.tv with uid 10235
+
+== 2a execucao (permissao de camera concedida via adb, app relancado as 20:02:16) ==
+-- log do WebView (console do app) --
+22:59:37.033 I/chromium( 4294): [INFO:CONSOLE:13] "[NTMax] adapter ready", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+22:59:39.048 I/chromium( 4294): [INFO:CONSOLE:13] "[NTMax] screen login", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+22:59:39.048 I/chromium( 4294): [INFO:CONSOLE:13] "[NTMax] camera: requesting", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+22:59:39.048 I/chromium( 4294): [INFO:CONSOLE:13] "[NTMax] keyboard bridge installed", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+22:59:39.048 I/chromium( 4294): [INFO:CONSOLE:13] "[NTMax] splash off", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+22:59:49.103 I/chromium( 4294): [INFO:CONSOLE:13] "[NTMax] camera: stream ok", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+23:00:38.557 I/AndroidRuntime( 4337): VM exiting with result code 0, cleanup skipped.
+23:00:46.765 I/chromium( 4645): [INFO:CONSOLE:13] "[NTMax] adapter ready", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+23:00:46.834 I/chromium( 4645): [INFO:CONSOLE:13] "[NTMax] screen login", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+23:00:48.389 I/chromium( 4645): [INFO:CONSOLE:13] "[NTMax] camera: requesting", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+23:00:48.389 I/chromium( 4645): [INFO:CONSOLE:13] "[NTMax] keyboard bridge installed", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+23:00:52.900 I/chromium( 4645): [INFO:CONSOLE:13] "[NTMax] splash off", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+23:00:55.125 I/chromium( 4645): [INFO:CONSOLE:13] "[NTMax] camera: stream ok", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+23:01:31.439 I/AndroidRuntime( 4683): VM exiting with result code 0, cleanup skipped.
+23:01:40.137 I/chromium( 4910): [INFO:CONSOLE:13] "[NTMax] adapter ready", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+23:01:42.464 I/chromium( 4910): [INFO:CONSOLE:13] "[NTMax] screen login", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+23:01:42.464 I/chromium( 4910): [INFO:CONSOLE:13] "[NTMax] camera: requesting", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+23:01:42.464 I/chromium( 4910): [INFO:CONSOLE:13] "[NTMax] keyboard bridge installed", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+23:01:42.465 I/chromium( 4910): [INFO:CONSOLE:13] "[NTMax] splash off", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+23:01:46.405 I/chromium( 4910): [INFO:CONSOLE:13] "[NTMax] camera: stream ok", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+-- top activity / pid --
+    topResumedActivity=ActivityRecord{166461569 u0 com.ntmax.tv/br.com.comboflix.tv.MainActivity t20}
+pid: 4910
+-- tela do emulador --
+Physical size: 1080x2400
+(emulador headless ficou em ROTATION_0/retrato; o app e sensorLandscape, por isso a captura sai cortada na lateral)
+-- pacote --
+    primaryCpuAbi=x86_64
+    versionCode=703 minSdk=32 targetSdk=36
+    versionName=0.7.3
