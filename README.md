@@ -1,6 +1,6 @@
 # NTMax
 
-App de TV **NTMax 0.7.3** (pacote `com.ntmax.tv`) — clone/rebrand do aplicativo alvo (0.7.3) com
+App de TV **NTMax 0.7.3** (pacote `com.ntmax.tv`) — com
 abertura própria, logo vermelho e a lista IPTV vindo de **link M3U** (colado ou QR Code) ou de
 uma **conta Xtream** (servidor, usuário e senha).
 
