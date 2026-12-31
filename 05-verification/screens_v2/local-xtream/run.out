@@ -1,0 +1,246 @@
+
+== PAGINA 1: Xtream ==
+  [xtream] [NTMax] adapter ready
+  [xtream] [NTMax] screen login
+  [xtream] [NTMax] camera: requesting
+  [xtream] [NTMax] keyboard bridge installed
+  [xtream] [NTMax] camera: first request failed NotFoundError
+  [xtream] [NTMax] camera: error NotFoundError Requested device not found
+  [xtream] [NTMax] tv: camera ausente, ativando envio pelo celular
+  [xtream] [NTMax] tv: bridge unavailable 
+  [xtream] [NTMax] splash off
+PASS login abre na aba Link M3U com a aba Xtream disponivel
+PASS aba M3U mostra so o campo de link; campos Xtream ocultos
+PASS texto de ajuda do login menciona o Xtream
+PASS clicar em Xtream ativa a aba
+PASS aba Xtream mostra servidor/usuario/senha e esconde o link M3U
+PASS foco vai para o campo Servidor Xtream
+  clickJs #nt-go true
+PASS servidor vazio: mensagem, foco no campo e botao livre
+  clickJs #nt-go true
+PASS servidor invalido (ftp://) mostra erro
+  clickJs #nt-go true
+PASS usuario vazio: mensagem e foco no usuario
+  clickJs #nt-go true
+PASS senha vazia: mensagem e foco na senha
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***
+  clickJs #nt-go true
+  [xtream] [NTMax] fetch progress loaded=42
+  [xtream] [NTMax] fetch done status=200 bytes=42 ms=457
+  [xtream] [NTMax] xtream fail Usuario ou senha Xtream incorretos. Confira e tente de novo.
+PASS senha errada: erro Xtream, "Atenção" e botao livre
+PASS continua na tela de entrada depois do erro
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/html/player_api.php?username=***&password=***
+  clickJs #nt-go true
+  [xtream] [NTMax] fetch progress loaded=43
+  [xtream] [NTMax] fetch done status=200 bytes=43 ms=65
+  [xtream] [NTMax] xtream fail O servidor nao respondeu como Xtream. Confira o endereco, usuario e senha.
+PASS servidor com HTML: avisa que nao respondeu como Xtream
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/nope/player_api.php?username=***&password=***
+  clickJs #nt-go true
+  [xtream] [NTMax] fetch progress loaded=3
+  [xtream] [NTMax] fetch done status=404 bytes=3 ms=6
+  [xtream] [NTMax] xtream fail O servidor Xtream respondeu com erro 404.
+PASS servidor Xtream com 404: mostra o codigo do erro
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***
+  clickJs #nt-go true
+  [xtream] [NTMax] fetch progress loaded=118
+  [xtream] [NTMax] fetch done status=200 bytes=118 ms=455
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_live_categories
+  [xtream] [NTMax] fetch progress loaded=104
+  [xtream] [NTMax] fetch done status=200 bytes=104 ms=454
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_live_streams
+  [xtream] [NTMax] fetch progress loaded=166
+  [xtream] [NTMax] fetch done status=200 bytes=166 ms=454
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_vod_categories
+  [xtream] [NTMax] fetch progress loaded=97
+  [xtream] [NTMax] fetch done status=200 bytes=95 ms=454
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_vod_streams
+  [xtream] [NTMax] fetch progress loaded=291
+  [xtream] [NTMax] fetch done status=200 bytes=291 ms=455
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_series_categories
+  [xtream] [NTMax] fetch progress loaded=55
+  [xtream] [NTMax] fetch done status=200 bytes=54 ms=455
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_series
+  [xtream] [NTMax] fetch progress loaded=158
+  [xtream] [NTMax] fetch done status=200 bytes=158 ms=454
+  [xtream] [NTMax] xtream done items=5 ms=3182
+  [xtream] [NTMax] list added id=lmyas6hogroc existed=false bytes=0 persisted=true
+  [xtream] [NTMax] list ready id=lmyas6hogroc existed=false count=5 persisted=true
+  [xtream] [NTMax] devcat source xtream host=127.0.0.1
+  [xtream] [NTMax] catalog built channels=2 movies=2 series=1
+  status vistos: ["Buscando e lendo a lista…","Buscando canais…","Buscando canais… 2","Buscando filmes… 2"]
+PASS login Xtream conclui: list ready count=5 persisted=true
+PASS botao Carregar lista fica ocupado durante a busca
+PASS status mostra o progresso do Xtream durante o carregamento
+PASS log fetch start com usuario/senha mascarados
+PASS log xtream done items=5
+PASS log list added persisted=true
+PASS DevCat recebeu a fonte Xtream
+  click [data-act="pf-default"]
+  home: {"topbar":true,"menu":"Início Ao vivo Filmes Séries Futebol","screenText":"LANÇAMENTO\nSérie\n2021\nDrama\nSERIE TESTE\n\nPlot S\n\n▶ Assistir\n☆ Favoritar\nLançamentos\nFilme Teste\nOutro Filme"}
+PASS depois do login Xtream o app entra na tela inicial (topbar visivel)
+PASS catalogo Xtream montado: 2 canais, 2 filmes, 1 serie
+PASS storage guarda a lista Xtream (base/usuario/senha/items=5, sem raw/url)
+PASS registro Xtream com titulo e contagens corretas
+PASS nenhum log [NTMax] expoe usuario ou senha do Xtream
+  clickMenu Ao vivo {"ok":true,"text":"Ao vivo"}
+  canais: "VOLTARmenu\nQuarta, 30 de dezembro\n20:43\nRecentes\n0\nFavoritos\n0\nPesquisar\nTodos\n2\nEsportes\n1\nOutros\n1\n\nTodos\n2 canais\n\nCanal X\n102\nCS\nCanal Sem Cat\nConectando…\nCanal X\n\nAO VIVO\n\nCanal X\n\nEste canal não tem programação na sua lista.\n\n☆  Favoritar\n☰  Guia do dia"
+PASS menu Ao vivo lista os 2 canais do Xtream
+  clickMenu Filmes {"ok":true,"text":"Filmes"}
+  filmes: "VOLTARmenu\nQuarta, 30 de dezembro\n20:43\nContinuar\n0\nFavoritos\n0\nPesquisar\nTodos\n2\nAção\n1\nVod\n1\nTodos os filmes\n\n2 títulos\n\n⇅ Ordem da lista\nFilme Teste\n2020\nOutro Filme"
+PASS menu Filmes lista os 2 filmes do Xtream
+  clickMenu Séries {"ok":true,"text":"Séries"}
+  series: "VOLTARmenu\nQuarta, 30 de dezembro\n20:43\nContinuar\n0\nFavoritos\n0\nPesquisar\nTodos\n1\nDrama\n1\nTodas as séries\n\n1 título\n\n⇅ Ordem da lista\nSerie Teste\n2021"
+PASS menu Séries lista a serie do Xtream
+  clickJs #tb-right [data-to="account"] true
+  clickJs #acc [data-act="lists"] true
+  minhas listas: {"rows":[{"id":"lmyas6hogroc","on":true,"title":"127.0.0.1 · Xtream","sub":"127.0.0.1","tag":"Em uso"}],"foot":["ml-add:＋ Adicionar lista","list-refresh:⟳ Atualizar lista em uso"],"footCount":"1 de 5 listas"}
+PASS Minhas listas mostra a lista Xtream em uso
+PASS lista Xtream com titulo do servidor
+PASS rodape "1 de 5 listas"
+  [xtream] [NTMax] screen listAdd
+  clickJs #lists [data-act="ml-add"] true
+PASS Adicionar lista abre na aba Link M3U
+PASS texto da tela Adicionar lista menciona o Xtream
+PASS aba Xtream funciona na tela Adicionar lista (foco no servidor)
+  clickJs #nt-add-go true
+PASS adicionar: servidor vazio mostra mensagem no formulario
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***
+  clickJs #nt-add-go true
+  [xtream] [NTMax] fetch progress loaded=119
+  [xtream] [NTMax] fetch done status=200 bytes=119 ms=458
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_live_categories
+  [xtream] [NTMax] fetch progress loaded=104
+  [xtream] [NTMax] fetch done status=200 bytes=104 ms=454
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_live_streams
+  [xtream] [NTMax] fetch progress loaded=166
+  [xtream] [NTMax] fetch done status=200 bytes=166 ms=456
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_vod_categories
+  [xtream] [NTMax] fetch progress loaded=97
+  [xtream] [NTMax] fetch done status=200 bytes=95 ms=454
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_vod_streams
+  [xtream] [NTMax] fetch progress loaded=291
+  [xtream] [NTMax] fetch done status=200 bytes=291 ms=454
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_series_categories
+  [xtream] [NTMax] fetch progress loaded=55
+  [xtream] [NTMax] fetch done status=200 bytes=54 ms=455
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_series
+  [xtream] [NTMax] fetch progress loaded=158
+  [xtream] [NTMax] fetch done status=200 bytes=158 ms=456
+  [xtream] [NTMax] xtream done items=5 ms=3190
+  [xtream] [NTMax] list added id=lmyas6t68gbs existed=false bytes=0 persisted=true
+  [xtream] [NTMax] add ready id=lmyas6t68gbs existed=false count=5 persisted=true
+  [xtream] [NTMax] devcat source xtream host=127.0.0.1
+  [xtream] [NTMax] catalog built channels=2 movies=2 series=1
+  apos adicionar: {"hasLists":true,"rows":[{"id":"lmyas6hogroc","on":false,"title":"127.0.0.1 · Xtream","sub":"127.0.0.1","tag":null},{"id":"lmyas6t68gbs","on":true,"title":"127.0.0.1 · Xtream","sub":"127.0.0.1","tag":"Em uso"}],"toast":"Lista adicionada e em uso.","footCount":"2 de 5 listas"}
+PASS segunda lista Xtream adicionada: volta para Minhas listas com 2 listas
+PASS lista nova Xtream fica em uso com toast original
+PASS rodape "2 de 5 listas"
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***
+  clickJs #lists [data-act="list-refresh"] true
+  [xtream] [NTMax] fetch progress loaded=119
+  [xtream] [NTMax] fetch done status=200 bytes=119 ms=455
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_live_categories
+  [xtream] [NTMax] fetch progress loaded=104
+  [xtream] [NTMax] fetch done status=200 bytes=104 ms=455
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_live_streams
+  [xtream] [NTMax] fetch progress loaded=166
+  [xtream] [NTMax] fetch done status=200 bytes=166 ms=455
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_vod_categories
+  [xtream] [NTMax] fetch progress loaded=97
+  [xtream] [NTMax] fetch done status=200 bytes=95 ms=455
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_vod_streams
+  [xtream] [NTMax] fetch progress loaded=291
+  [xtream] [NTMax] fetch done status=200 bytes=291 ms=453
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_series_categories
+  [xtream] [NTMax] fetch progress loaded=55
+  [xtream] [NTMax] fetch done status=200 bytes=54 ms=455
+  [xtream] [NTMax] fetch start http://127.0.0.1:50571/xt/player_api.php?username=***&password=***&action=get_series
+  [xtream] [NTMax] fetch progress loaded=158
+  [xtream] [NTMax] fetch done status=200 bytes=158 ms=455
+  [xtream] [NTMax] xtream done items=5 ms=3183
+  [xtream] [NTMax] list added id=lmyas6t68gbs existed=true bytes=0 persisted=true
+  [xtream] [NTMax] refresh ok items=5
+  [xtream] [NTMax] devcat source xtream host=127.0.0.1
+  [xtream] [NTMax] catalog built channels=2 movies=2 series=1
+  apos atualizar: {"toast":"Lista atualizada: 2 canais, 2 filmes e 1 séries.","refresh":true}
+PASS Atualizar lista em uso (Xtream) busca de novo no servidor
+PASS toast original "Lista atualizada..."
+  clickJs #lists .ml-row[data-id="lmyas6hogroc"] true
+PASS dialogo original para trocar de lista Xtream
+  [xtream] [NTMax] devcat source xtream host=127.0.0.1
+  [xtream] [NTMax] catalog built channels=2 movies=2 series=1
+  clickJs #dialog [data-act="acc-list"] true
+  apos trocar: {"rows":[{"id":"lmyas6hogroc","on":true,"title":"127.0.0.1 · Xtream","sub":"127.0.0.1","tag":"Em uso"},{"id":"lmyas6t68gbs","on":false,"title":"127.0.0.1 · Xtream","sub":"127.0.0.1","tag":null}],"toast":"Lista trocada."}
+PASS troca para a primeira lista Xtream (toast original)
+PASS catalogo Xtream da primeira lista e remontado na troca
+  clickJs #lists .ml-row[data-id="lmyas6t68gbs"] true
+  clickJs #dialog [data-act="ml-out"] true
+  clickJs #dialog [data-act="ml-out-ok"] true
+  apos remover inativa: {"rows":[{"id":"lmyas6hogroc","on":true,"title":"127.0.0.1 · Xtream","sub":"127.0.0.1","tag":"Em uso"}],"toast":"Lista removida.","footCount":"1 de 5 listas"}
+PASS remove a lista Xtream inativa e sobra 1 em uso
+  clickJs #lists .ml-row[data-id="lmyas6hogroc"] true
+  clickJs #dialog [data-act="ml-out"] true
+PASS dialogo da ultima lista avisa que volta para a tela de entrar
+  [xtream] [NTMax] screen login
+  [xtream] [NTMax] camera: requesting
+  clickJs #dialog [data-act="ml-out-ok"] true
+  [xtream] [NTMax] camera: first request failed NotFoundError
+  [xtream] [NTMax] camera: error NotFoundError Requested device not found
+  [xtream] [NTMax] tv: camera ausente, ativando envio pelo celular
+  [xtream] [NTMax] tv: bridge unavailable 
+  apos sair da ultima: {"hasLogin":true,"tab":"m3u","urlVis":true,"xhostVis":false,"toast":"Você saiu da lista. Entre com outra."}
+PASS sem listas, volta para o login na aba M3U (campos Xtream escondidos)
+PASS storage sem listas depois de remover todas
+
+== PAGINA 2: M3U com progresso ==
+  [m3u] [NTMax] adapter ready
+  [m3u] [NTMax] screen login
+  [m3u] [NTMax] camera: requesting
+  [m3u] [NTMax] keyboard bridge installed
+  [m3u] [NTMax] camera: first request failed NotFoundError
+  [m3u] [NTMax] camera: error NotFoundError Requested device not found
+  [m3u] [NTMax] tv: camera ausente, ativando envio pelo celular
+  [m3u] [NTMax] tv: bridge unavailable 
+  [m3u] [NTMax] splash off
+  [m3u] [NTMax] input len=37 kind=url
+  [m3u] [NTMax] fetch start http://127.0.0.1:50571/slow/lista.m3u
+  [m3u] [NTMax] fetch progress loaded=114 total=906
+  [m3u] [NTMax] fetch progress loaded=684 total=906
+  [m3u] [NTMax] fetch done status=200 bytes=903 ms=1853
+  [m3u] [NTMax] list added id=lmyas7cmcnxs existed=false bytes=902 persisted=true
+  [m3u] [NTMax] list ready id=lmyas7cmcnxs existed=false count=8 persisted=true
+  [m3u] [NTMax] catalog built channels=3 movies=2 series=1
+  status vistos: ["Buscando e lendo a lista…","Baixando a lista… 0 KB de 1 KB (50%)"]
+PASS download M3U mostra "Baixando a lista… X de Y (Z%)" no status
+PASS status inicial "Buscando e lendo a lista…" aparece
+PASS botao fica ocupado durante o download M3U
+PASS log fetch progress loaded/total
+PASS log fetch done status=200
+PASS lista M3U lenta conclui com count=8
+  click [data-act="pf-default"]
+PASS lista M3U carregada abre a tela inicial
+PASS catalogo M3U montado: 3 canais, 2 filmes, 1 serie
+
+== PAGINA 3: erros M3U ==
+  [erros] [NTMax] adapter ready
+  [erros] [NTMax] screen login
+  [erros] [NTMax] camera: requesting
+  [erros] [NTMax] keyboard bridge installed
+  [erros] [NTMax] camera: first request failed NotFoundError
+  [erros] [NTMax] camera: error NotFoundError Requested device not found
+  [erros] [NTMax] tv: camera ausente, ativando envio pelo celular
+  [erros] [NTMax] tv: bridge unavailable 
+  [erros] [NTMax] splash off
+  [erros] [NTMax] input len=36 kind=url
+  [erros] [NTMax] fetch start http://127.0.0.1:50571/bad/lista.m3u
+  [erros] [NTMax] fetch progress loaded=3
+  [erros] [NTMax] fetch done status=404 bytes=3 ms=14
+PASS M3U com HTTP 404 mostra erro claro e libera o botao
+  [erros] [NTMax] input len=28 kind=url
+  [erros] [NTMax] fetch start http://127.0.0.1:1/lista.m3u
+  [erros] [NTMax] fetch error ms=4
+PASS link inacessivel mostra "Falha de rede" e libera o botao
+
+TODOS OS PASSOS PASSARAM C:\Users\djnat\Documents\Qoder\2026-12-27\55f66d27\clones\ntmax\05-verification\screens_v2\local-xtream

@@ -1,0 +1,201 @@
+  console> [NTMax] adapter ready
+  console> [NTMax] screen login
+  console> [NTMax] camera: requesting
+  console> [NTMax] keyboard bridge installed
+  console> [NTMax] camera: first request failed NotFoundError
+  console> [NTMax] camera: error NotFoundError Requested device not found
+  console> [NTMax] tv: camera ausente, ativando envio pelo celular
+  console> [NTMax] tv: bridge unavailable 
+  console> [NTMax] splash off
+== 01-login ==
+{
+ "hash": "",
+ "topbarClass": "",
+ "topbarHidden": true,
+ "topbarCS": {
+  "display": "none",
+  "opacity": "1",
+  "transform": "none",
+  "height": "190px",
+  "visibility": "visible",
+  "position": "absolute"
+ },
+ "screenKids": [
+  "DIV#act.act"
+ ],
+ "liveClass": null,
+ "vodClass": null,
+ "active": "BODY#. inTopbar=false",
+ "lvTopCS": null,
+ "fsBrand": null,
+ "toast": "",
+ "text": "09:39\n\nCONECTAR SUA LISTA\n\nJá tem sua lista?\n\nCole o link da lista M3U, leia o QR Code ou use o Xtream. Canais, filmes e séries aparecem na hora.\n\nLink M3U\nXtream\nLINK DA LISTA M3U\nCarregar lista\n\nOU\n\nLEITURA PELO QR CODE\n\nAponte a câmera para o QR\nCâmera indisponível: nenhuma camera encontrada. Use"
+}
+  console> [NTMax] input len=35 kind=url
+  console> [NTMax] fetch start http://127.0.0.1:52255/td/lista.m3u
+  console> [NTMax] fetch progress loaded=906
+  console> [NTMax] fetch done status=200 bytes=903 ms=8
+  console> [NTMax] list added id=lmybjwb08ab6 existed=false bytes=902 persisted=true
+  console> [NTMax] list ready id=lmybjwb08ab6 existed=false count=8 persisted=true
+  console> [NTMax] catalog built channels=3 movies=2 series=1
+== 02-after-login ==
+{
+ "hash": "",
+ "topbarClass": "",
+ "topbarHidden": true,
+ "topbarCS": {
+  "display": "none",
+  "opacity": "1",
+  "transform": "none",
+  "height": "190px",
+  "visibility": "visible",
+  "position": "absolute"
+ },
+ "screenKids": [
+  "DIV#profiles.profiles first"
+ ],
+ "liveClass": null,
+ "vodClass": null,
+ "active": "BODY#. inTopbar=false",
+ "lvTopCS": null,
+ "fsBrand": null,
+ "toast": "",
+ "text": "Bem-vindo ao NTMax!\n\nComo você quer começar?\n\nUsar o perfil Principal\n\nEntra direto, sem configurar nada.\nDá para mudar o nome e o ícone depois.\n\n▶ Começar agora\nCriar meu perfil\n\nEscolha um nome e um ícone.\nAté 4 perfis, cada um com seus favoritos.\n\n＋ Criar perfil"
+}
+achou [data-act="pf-default"] -> clicando
+== 03-home-try ==
+{
+ "hash": "",
+ "topbarClass": "",
+ "topbarHidden": false,
+ "topbarCS": {
+  "display": "flex",
+  "opacity": "1",
+  "transform": "none",
+  "height": "190px",
+  "visibility": "visible",
+  "position": "absolute"
+ },
+ "screenKids": [
+  "DIV#.page home"
+ ],
+ "liveClass": null,
+ "vodClass": null,
+ "active": "BODY#. inTopbar=false",
+ "lvTopCS": null,
+ "fsBrand": null,
+ "toast": "Olá, Principal!",
+ "text": "LANÇAMENTO\nFilme\n2020\nFilmes\nFILME TESTE UM\n\n▶ Assistir\n☆ Favoritar\nLançamentos\nFilme Teste Um\nFilme Teste Dois"
+}
+== 04-live ==
+{
+ "hash": "",
+ "topbarClass": "fs",
+ "topbarHidden": false,
+ "topbarCS": {
+  "display": "flex",
+  "opacity": "0",
+  "transform": "matrix(1, 0, 0, 1, 0, -209)",
+  "height": "190px",
+  "visibility": "visible",
+  "position": "absolute"
+ },
+ "screenKids": [
+  "DIV#live.live groups-open fixed"
+ ],
+ "liveClass": "live groups-open fixed",
+ "vodClass": null,
+ "active": "BODY#.media-on inTopbar=false",
+ "lvTopCS": {
+  "display": "none",
+  "top": "36px"
+ },
+ "fsBrand": {
+  "display": "block",
+  "left": "112px",
+  "top": "46px",
+  "rect": [
+   93,
+   38,
+   102,
+   43
+  ]
+ },
+ "toast": "Olá, Principal!",
+ "text": "VOLTARmenu\nQuinta, 31 de dezembro\n09:39\nRecentes\n0\nFavoritos\n0\nPesquisar\nTodos\n3\nTeste\n2\nFilmes\n1\n\nTodos\n3 canais\n\nCanal Teste TS\n2\nCT\nCanal Teste HLS\n3\nCO\nCanal Offline Teste\n\nEste canal não abriu agora. Tente outro ou volte mais tarde.\n\nCanal Teste TS\n\nAO VIVO\n\nCanal Teste TS\n\nEste canal não tem p"
+}
+== 05-live-after-up ==
+{
+ "hash": "",
+ "topbarClass": "fs peek",
+ "topbarHidden": false,
+ "topbarCS": {
+  "display": "flex",
+  "opacity": "1",
+  "transform": "none",
+  "height": "150px",
+  "visibility": "visible",
+  "position": "absolute"
+ },
+ "screenKids": [
+  "DIV#live.live groups-open fixed"
+ ],
+ "liveClass": "live groups-open fixed",
+ "vodClass": null,
+ "active": "BODY#.media-on inTopbar=false",
+ "lvTopCS": {
+  "display": "none",
+  "top": "36px"
+ },
+ "fsBrand": {
+  "display": "block",
+  "left": "112px",
+  "top": "46px",
+  "rect": [
+   93,
+   38,
+   102,
+   43
+  ]
+ },
+ "toast": "Olá, Principal!",
+ "text": "VOLTARmenu\nQuinta, 31 de dezembro\n09:39\nRecentes\n0\nFavoritos\n0\nPesquisar\nTodos\n3\nTeste\n2\nFilmes\n1\n\nTodos\n3 canais\n\nCanal Teste TS\n2\nCT\nCanal Teste HLS\n3\nCO\nCanal Offline Teste\n\nEste canal não abriu agora. Tente outro ou volte mais tarde.\n\nCanal Teste TS\n\nAO VIVO\n\nCanal Teste TS\n\nEste canal não tem p"
+}
+== 06-live-after-down ==
+{
+ "hash": "",
+ "topbarClass": "fs",
+ "topbarHidden": false,
+ "topbarCS": {
+  "display": "flex",
+  "opacity": "0",
+  "transform": "matrix(1, 0, 0, 1, 0, -209)",
+  "height": "190px",
+  "visibility": "visible",
+  "position": "absolute"
+ },
+ "screenKids": [
+  "DIV#live.live groups-open fixed"
+ ],
+ "liveClass": "live groups-open fixed",
+ "vodClass": null,
+ "active": "BODY#.media-on inTopbar=false",
+ "lvTopCS": {
+  "display": "none",
+  "top": "36px"
+ },
+ "fsBrand": {
+  "display": "block",
+  "left": "112px",
+  "top": "46px",
+  "rect": [
+   93,
+   38,
+   102,
+   43
+  ]
+ },
+ "toast": "Olá, Principal!",
+ "text": "VOLTARmenu\nQuinta, 31 de dezembro\n09:39\nRecentes\n0\nFavoritos\n0\nPesquisar\nTodos\n3\nTeste\n2\nFilmes\n1\n\nTodos\n3 canais\n\nCanal Teste TS\n2\nCT\nCanal Teste HLS\n3\nCO\nCanal Offline Teste\n\nEste canal não abriu agora. Tente outro ou volte mais tarde.\n\nCanal Teste TS\n\nAO VIVO\n\nCanal Teste TS\n\nEste canal não tem p"
+}
+OK C:\Users\djnat\Documents\Qoder\2026-12-27\55f66d27\clones\ntmax\05-verification\screens_v2\local

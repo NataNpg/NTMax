@@ -1,0 +1,125 @@
+Failed to load resource: net::ERR_FAILED
+Failed to load resource: the server responded with a status of 404 (Not Found)
+[NTMax] adapter ready
+[NTMax] screen login
+[NTMax] camera: requesting
+[NTMax] keyboard bridge installed
+[DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+[NTMax] camera: first request failed NotFoundError
+[NTMax] camera: error NotFoundError Requested device not found
+[NTMax] tv: camera ausente, ativando envio pelo celular
+[NTMax] tv: bridge unavailable 
+[NTMax] splash off
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***
+[NTMax] fetch progress loaded=42
+[NTMax] fetch done status=200 bytes=42 ms=457
+[NTMax] xtream fail Usuario ou senha Xtream incorretos. Confira e tente de novo.
+[NTMax] fetch start http://127.0.0.1:56819/html/player_api.php?username=***&password=***
+[NTMax] fetch progress loaded=43
+[NTMax] fetch done status=200 bytes=43 ms=65
+[NTMax] xtream fail O servidor nao respondeu como Xtream. Confira o endereco, usuario e senha.
+[NTMax] fetch start http://127.0.0.1:56819/nope/player_api.php?username=***&password=***
+Failed to load resource: the server responded with a status of 404 (Not Found)
+[NTMax] fetch progress loaded=3
+[NTMax] fetch done status=404 bytes=3 ms=6
+[NTMax] xtream fail O servidor Xtream respondeu com erro 404.
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***
+[NTMax] fetch progress loaded=118
+[NTMax] fetch done status=200 bytes=118 ms=458
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_live_categories
+[NTMax] fetch progress loaded=104
+[NTMax] fetch done status=200 bytes=104 ms=456
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_live_streams
+[NTMax] fetch progress loaded=166
+[NTMax] fetch done status=200 bytes=166 ms=453
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_vod_categories
+[NTMax] fetch progress loaded=97
+[NTMax] fetch done status=200 bytes=95 ms=455
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_vod_streams
+[NTMax] fetch progress loaded=291
+[NTMax] fetch done status=200 bytes=291 ms=455
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_series_categories
+[NTMax] fetch progress loaded=55
+[NTMax] fetch done status=200 bytes=54 ms=454
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_series
+[NTMax] fetch progress loaded=158
+[NTMax] fetch done status=200 bytes=158 ms=457
+[NTMax] xtream done items=5 ms=3191
+[NTMax] list added id=lmybjte5ep4e existed=false bytes=0 persisted=true
+[NTMax] list ready id=lmybjte5ep4e existed=false count=5 persisted=true
+[NTMax] devcat source xtream host=127.0.0.1
+[NTMax] catalog built channels=2 movies=2 series=1
+Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+Failed to load resource: the server responded with a status of 404 (Not Found)
+[MSEController] > MediaSource onSourceOpen
+Failed to load resource: the server responded with a status of 404 (Not Found)
+[IOController] > Loader error, code = 404, msg = Not Found
+[TransmuxingController] > IOException: type = HttpStatusCodeInvalid, code = 404, msg = Not Found
+Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+Failed to load resource: net::ERR_NAME_NOT_RESOLVED
+[NTMax] screen listAdd
+[DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***
+[NTMax] fetch progress loaded=119
+[NTMax] fetch done status=200 bytes=119 ms=457
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_live_categories
+[NTMax] fetch progress loaded=104
+[NTMax] fetch done status=200 bytes=104 ms=455
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_live_streams
+[NTMax] fetch progress loaded=166
+[NTMax] fetch done status=200 bytes=166 ms=454
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_vod_categories
+[NTMax] fetch progress loaded=97
+[NTMax] fetch done status=200 bytes=95 ms=461
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_vod_streams
+[NTMax] fetch progress loaded=291
+[NTMax] fetch done status=200 bytes=291 ms=510
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_series_categories
+[NTMax] fetch progress loaded=55
+[NTMax] fetch done status=200 bytes=54 ms=464
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_series
+[NTMax] fetch progress loaded=158
+[NTMax] fetch done status=200 bytes=158 ms=465
+[NTMax] xtream done items=5 ms=3267
+[NTMax] list added id=lmybjtpr8omj existed=false bytes=0 persisted=true
+[NTMax] add ready id=lmybjtpr8omj existed=false count=5 persisted=true
+[NTMax] devcat source xtream host=127.0.0.1
+[NTMax] catalog built channels=2 movies=2 series=1
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***
+[NTMax] fetch progress loaded=119
+[NTMax] fetch done status=200 bytes=119 ms=454
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_live_categories
+[NTMax] fetch progress loaded=104
+[NTMax] fetch done status=200 bytes=104 ms=458
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_live_streams
+[NTMax] fetch progress loaded=166
+[NTMax] fetch done status=200 bytes=166 ms=456
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_vod_categories
+[NTMax] fetch progress loaded=97
+[NTMax] fetch done status=200 bytes=95 ms=461
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_vod_streams
+[NTMax] fetch progress loaded=291
+[NTMax] fetch done status=200 bytes=291 ms=462
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_series_categories
+[NTMax] fetch progress loaded=55
+[NTMax] fetch done status=200 bytes=54 ms=454
+[NTMax] fetch start http://127.0.0.1:56819/xt/player_api.php?username=***&password=***&action=get_series
+[NTMax] fetch progress loaded=158
+[NTMax] fetch done status=200 bytes=158 ms=454
+[NTMax] xtream done items=5 ms=3201
+[NTMax] list added id=lmybjtpr8omj existed=true bytes=0 persisted=true
+[NTMax] refresh ok items=5
+[NTMax] devcat source xtream host=127.0.0.1
+[NTMax] catalog built channels=2 movies=2 series=1
+[NTMax] devcat source xtream host=127.0.0.1
+[NTMax] catalog built channels=2 movies=2 series=1
+[NTMax] screen login
+[NTMax] camera: requesting
+[NTMax] camera: first request failed NotFoundError
+[NTMax] camera: error NotFoundError Requested device not found
+[NTMax] tv: camera ausente, ativando envio pelo celular
+[NTMax] tv: bridge unavailable 
+[DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o

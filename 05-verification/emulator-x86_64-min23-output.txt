@@ -1,0 +1,49 @@
+== emulador NTG_Test (x86_64, API 37) na porta 5560 ==
+inicio: 2026-12-29 20:12:52  apk: 150589991 bytes  sha256: d49324086d9c0af6428c9ed6af56cbc6cb1cf8fc5270f0c57c319ffced1b06d0
+boot_completed em: 20:13:37
+android: 17  sdk: 37  abilist: x86_64,arm64-v8a
+== instalacao ==
+Performing Incremental Install
+Performing Streamed Install
+Success
+== pacote instalado ==
+    codePath=/data/app/~~v2P6GvyoE9Rjy8zsuc80Ww==/com.ntmax.tv-fGhNVIiI91eWibunGtlPwg==
+    primaryCpuAbi=x86_64
+    versionCode=703 minSdk=23 targetSdk=36
+    versionName=0.7.3
+== 1a abertura ==
+Starting: Intent { cmp=com.ntmax.tv/br.com.comboflix.tv.MainActivity }
+Status: ok
+Activity: com.ntmax.tv/br.com.comboflix.tv.MainActivity
+TotalTime: 8876
+shot 01-5s: 155120 bytes
+shot 02-15s: 282540 bytes
+== console [NTMax] ==
+12-29 23:14:46.572  2365  2426 D AlphabeticIndexCompat: computeSectionName: cs: NTMax sectionName: N
+12-29 23:14:50.184  2365  2426 D AlphabeticIndexCompat: computeSectionName: cs: NTMax sectionName: N
+12-29 23:14:52.186  2365  2426 D AlphabeticIndexCompat: computeSectionName: cs: NTMax sectionName: N
+12-29 23:14:59.078  2829  2829 I NTMax   : [NTMax] adapter ready (file:///android_asset/www/js/ntmax.js?v=0.7.3b:13)
+12-29 23:14:59.078  2829  2829 I chromium: [INFO:CONSOLE:13] "[NTMax] adapter ready", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+12-29 23:15:01.106  2829  2829 I NTMax   : [NTMax] screen login (file:///android_asset/www/js/ntmax.js?v=0.7.3b:13)
+12-29 23:15:01.152  2829  2829 I chromium: [INFO:CONSOLE:13] "[NTMax] screen login", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+12-29 23:15:01.152  2829  2829 I NTMax   : [NTMax] camera: requesting (file:///android_asset/www/js/ntmax.js?v=0.7.3b:13)
+12-29 23:15:01.152  2829  2829 I chromium: [INFO:CONSOLE:13] "[NTMax] camera: requesting", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+12-29 23:15:01.152  2829  2829 I NTMax   : [NTMax] keyboard bridge installed (file:///android_asset/www/js/ntmax.js?v=0.7.3b:13)
+12-29 23:15:01.152  2829  2829 I chromium: [INFO:CONSOLE:13] "[NTMax] keyboard bridge installed", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+12-29 23:15:01.152  2829  2829 I NTMax   : [NTMax] splash off (file:///android_asset/www/js/ntmax.js?v=0.7.3b:13)
+12-29 23:15:01.152  2829  2829 I chromium: [INFO:CONSOLE:13] "[NTMax] splash off", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+12-29 23:15:08.808  2829  2829 I NTMax   : [NTMax] adapter ready (file:///android_asset/www/js/ntmax.js?v=0.7.3b:13)
+12-29 23:15:08.808  2829  2829 I chromium: [INFO:CONSOLE:13] "[NTMax] adapter ready", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+12-29 23:15:08.809  2829  2829 I NTMax   : [NTMax] screen login (file:///android_asset/www/js/ntmax.js?v=0.7.3b:13)
+12-29 23:15:08.809  2829  2829 I chromium: [INFO:CONSOLE:13] "[NTMax] screen login", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+12-29 23:15:08.809  2829  2829 I NTMax   : [NTMax] camera: requesting (file:///android_asset/www/js/ntmax.js?v=0.7.3b:13)
+12-29 23:15:08.809  2829  2829 I chromium: [INFO:CONSOLE:13] "[NTMax] camera: requesting", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+12-29 23:15:08.809  2829  2829 I NTMax   : [NTMax] keyboard bridge installed (file:///android_asset/www/js/ntmax.js?v=0.7.3b:13)
+12-29 23:15:08.809  2829  2829 I chromium: [INFO:CONSOLE:13] "[NTMax] keyboard bridge installed", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+12-29 23:15:11.185  2829  2829 I NTMax   : [NTMax] splash off (file:///android_asset/www/js/ntmax.js?v=0.7.3b:13)
+12-29 23:15:11.185  2829  2829 I chromium: [INFO:CONSOLE:13] "[NTMax] splash off", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+12-29 23:15:17.604  2829  2829 I NTMax   : [NTMax] camera: stream ok (file:///android_asset/www/js/ntmax.js?v=0.7.3b:13)
+12-29 23:15:17.604  2829  2829 I chromium: [INFO:CONSOLE:13] "[NTMax] camera: stream ok", source: file:///android_asset/www/js/ntmax.js?v=0.7.3b (13)
+== crash? ==
+== top activity ==
+fim: 20:15:24

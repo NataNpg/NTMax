@@ -1,0 +1,88 @@
+  console> [NTMax] adapter ready
+  console> [NTMax] screen login
+  console> [NTMax] camera: requesting
+  console> [NTMax] keyboard bridge installed
+  console> [NTMax] camera: first request failed NotFoundError
+  console> [NTMax] camera: error NotFoundError Requested device not found
+  console> [NTMax] tv: camera ausente, ativando envio pelo celular
+  console> [NTMax] tv: bridge unavailable 
+  console> [NTMax] splash off
+  console> [NTMax] input len=35 kind=url
+  console> [NTMax] fetch start http://127.0.0.1:57332/td/lista.m3u
+  console> [NTMax] fetch progress loaded=906
+  console> [NTMax] fetch done status=200 bytes=903 ms=10
+  console> [NTMax] list added id=lmybjvdqrro6 existed=false bytes=902 persisted=true
+  console> [NTMax] list ready id=lmybjvdqrro6 existed=false count=8 persisted=true
+  console> [NTMax] catalog built channels=3 movies=2 series=1
+welcome click [data-act="pf-default"]
+apos welcome: {"screen":["DIV#"],"hasLogin":false,"hasLists":false,"hasAdd":false,"crumb":null,"rows":[],"foot":[],"footCount":null,"toast":"Olá, Principal!","msg":"","dialogVisible":false,"dialogText":"","screenText":"LANÇAMENTO\nFilme\n2020\nFilmes\nFILME TESTE UM\n\n▶ Assistir\n☆ Favoritar\nLançamentos\nFilme Teste Um\nFilme Teste Dois","hash":""}
+  clickJs #tb-right [data-to="account"] true
+conta: {"screen":["DIV#acc"],"screenText":"ConfiguraçõesPrincipal\n\nASSINATURA\n\nAtivo\n\nVálido sem data de vencimento\n\nAcompanha a validade da sua lista\n\nLista\nEm dia\nEste aparelho\n7F:BC:96:E7:EF:36\nVersão do app\n0.7.3\nPEDIR UMA LISTA\nSolicitar "}
+PASS tela Conta original tem opcao "Minhas listas"
+  clickJs #acc [data-act="lists"] true
+minhas listas: {"screen":["DIV#lists"],"crumb":"Conta · Minhas listas","rows":[{"id":"lmybjvdqrro6","on":true,"n":"1","title":"127.0.0.1 · lista.m3u","sub":"127.0.0.1","tag":"Em uso"}],"foot":["ml-add:＋ Adicionar lista","list-refresh:⟳ Atualizar lista em uso"],"footCount":"1 de 5 listas"}
+PASS Minhas listas (tela original) mostra 1 lista
+PASS lista unica marcada "Em uso"
+PASS botoes originais Adicionar/Atualizar presentes
+PASS rodape "1 de 5 listas"
+PASS cabecalho Conta · Minhas listas
+  console> [NTMax] screen listAdd
+  clickJs #lists [data-act="ml-add"] true
+adicionar lista: {"screen":["DIV#ml-add"],"hasAdd":true,"crumb":"Conta · Adicionar lista","screenText":"NOVA LISTA\n\nAdicionar lista\n\nCole o link de outra lista M3U ou use os dados do Xtream. Ela fica salva aqui para você trocar quando quiser.\n\nLink M3U\nXtream\nLINK DA LISTA M3U\nAdicionar"}
+PASS tela "Adicionar lista" abre com campo de link e botao
+PASS titulo/cabecalho iguais ao original
+  clickJs #nt-add-go true
+PASS link vazio mostra mensagem
+  console> [NTMax] input len=36 kind=url
+  console> [NTMax] fetch start http://127.0.0.1:57332/td/lista2.m3u
+  clickJs #nt-add-go true
+  console> [NTMax] fetch progress loaded=174
+  console> [NTMax] fetch done status=200 bytes=174 ms=6
+  console> [NTMax] list added id=lmybjvl4clw1 existed=false bytes=173 persisted=true
+  console> [NTMax] add ready id=lmybjvl4clw1 existed=false count=2 persisted=true
+  console> [NTMax] catalog built channels=2 movies=0 series=0
+apos adicionar: {"screen":["DIV#lists"],"rows":[{"id":"lmybjvdqrro6","on":false,"n":"1","title":"127.0.0.1 · lista.m3u","sub":"127.0.0.1","tag":null},{"id":"lmybjvl4clw1","on":true,"n":"2","title":"127.0.0.1 · lista2.m3u","sub":"127.0.0.1","tag":"Em uso"}],"footCount":"2 de 5 listas","toast":"Lista adicionada e em uso."}
+PASS voltou para Minhas listas com 2 listas
+PASS lista nova fica em uso
+PASS toast original "Lista adicionada e em uso."
+PASS rodape "2 de 5 listas"
+  console> [NTMax] fetch start http://127.0.0.1:57332/td/lista2.m3u
+  clickJs #lists [data-act="list-refresh"] true
+  console> [NTMax] fetch progress loaded=174
+  console> [NTMax] fetch done status=200 bytes=174 ms=7
+  console> [NTMax] refresh ok bytes=174
+  console> [NTMax] catalog built channels=2 movies=0 series=0
+apos atualizar: {"toast":"Lista atualizada: 2 canais, 0 filmes e 0 séries.","rows":[{"id":"lmybjvdqrro6","on":false,"n":"1","title":"127.0.0.1 · lista.m3u","sub":"127.0.0.1","tag":null},{"id":"lmybjvl4clw1","on":true,"n":"2","title":"127.0.0.1 · lista2.m3u","sub":"127.0.0.1","tag":"Em uso"}]}
+PASS toast original de lista atualizada com contagem
+  clickJs #lists .ml-row[data-id="lmybjvdqrro6"] true
+dialogo lista: {"dialogVisible":true,"dialogText":"127.0.0.1 · lista.m3u\n\nAo vivo, filmes e séries passam a vir desta lista.\n\nUsar esta lista\nSair desta lista\nCancelar"}
+PASS dialogo original da lista aberto
+  console> [NTMax] catalog built channels=3 movies=2 series=1
+  clickJs #dialog [data-act="acc-list"] true
+apos trocar: {"rows":[{"id":"lmybjvdqrro6","on":true,"n":"1","title":"127.0.0.1 · lista.m3u","sub":"127.0.0.1","tag":"Em uso"},{"id":"lmybjvl4clw1","on":false,"n":"2","title":"127.0.0.1 · lista2.m3u","sub":"127.0.0.1","tag":null}],"toast":"Lista trocada."}
+PASS lista 1 passa a ficar "Em uso"
+PASS toast original "Lista trocada."
+  clickJs #lists .ml-row[data-id="lmybjvl4clw1"] true
+  clickJs #dialog [data-act="ml-out"] true
+PASS confirmacao original "Sair desta lista?"
+  clickJs #dialog [data-act="ml-out-ok"] true
+apos remover: {"rows":[{"id":"lmybjvdqrro6","on":true,"n":"1","title":"127.0.0.1 · lista.m3u","sub":"127.0.0.1","tag":"Em uso"}],"toast":"Lista removida.","footCount":"1 de 5 listas"}
+PASS sobra 1 lista em uso
+PASS toast original "Lista removida."
+PASS rodape "1 de 5 listas"
+  clickJs #lists .ml-row[data-id="lmybjvdqrro6"] true
+  clickJs #dialog [data-act="ml-out"] true
+dialogo ultima: {"dialogText":"Sair desta lista?\n\nÉ a única lista deste aparelho. O app volta para a tela de entrar, para você conectar outra lista.\n\nSair da lista\nCancelar"}
+PASS dialogo da ultima lista avisa que vai para a tela de entrar
+  console> [NTMax] screen login
+  console> [NTMax] camera: requesting
+  clickJs #dialog [data-act="ml-out-ok"] true
+  console> [NTMax] camera: first request failed NotFoundError
+  console> [NTMax] camera: error NotFoundError Requested device not found
+  console> [NTMax] tv: camera ausente, ativando envio pelo celular
+  console> [NTMax] tv: bridge unavailable 
+apos sair da ultima: {"hasLogin":true,"toast":"Você saiu da lista. Entre com outra."}
+PASS sem listas, volta para a tela de entrada NTMax
+PASS toast original "Você saiu da lista. Entre com outra."
+
+TODOS OS PASSOS PASSARAM C:\Users\djnat\Documents\Qoder\2026-12-27\55f66d27\clones\ntmax\05-verification\screens_v2\local-listas

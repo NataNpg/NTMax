@@ -1,0 +1,38 @@
+# Chave de assinatura local (nunca publicar)
+04-build/signing/
+
+# Saidas de build (o APK assinado fica nas Releases)
+04-build/out/
+04-build/apktool/build/
+04-build/native/classes/
+04-build/native/dex/
+
+# Base original do aplicativo alvo, APKs de terceiros e material de engenharia reversa (nao redistribuir)
+01-evidence/apk-alvo/
+01-evidence/screens-alvo/
+02-rea/
+99-descartado-alvo-local/
+
+# Projeto apktool: so os arquivos proprios entram no repo (o resto e decodificado da base)
+04-build/apktool/*
+!04-build/apktool/AndroidManifest.xml
+!04-build/apktool/apktool.yml
+!04-build/apktool/res/
+04-build/apktool/res/*
+!04-build/apktool/res/values/
+04-build/apktool/res/values/*
+!04-build/apktool/res/values/styles.xml
+!04-build/apktool/assets/
+04-build/apktool/assets/*
+!04-build/apktool/assets/www/
+04-build/apktool/assets/www/*
+!04-build/apktool/assets/www/index.html
+!04-build/apktool/assets/www/css/
+04-build/apktool/assets/www/css/*
+!04-build/apktool/assets/www/css/ntmax.css
+!04-build/apktool/assets/www/js/
+04-build/apktool/assets/www/js/*
+!04-build/apktool/assets/www/js/ntmax.js
+
+# Estudo do JS do alvo (pretty-print) fica fora
+04-build/rework/deobf/

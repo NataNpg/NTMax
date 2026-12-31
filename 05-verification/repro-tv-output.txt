@@ -1,0 +1,100 @@
+== Caso A: sem camera + NtLink ok ==
+  [A] [NTMax] adapter ready
+  [A] [NTMax] screen login
+  [A] [NTMax] camera: requesting
+  [A] [NTMax] keyboard bridge installed
+  [A] [NTMax] camera: first request failed NotFoundError
+  [A] [NTMax] camera: error NotFoundError Requested device not found
+  [A] [NTMax] tv: camera ausente, ativando envio pelo celular
+  [A] [NTMax] tv: qr ready port=45678
+  [A] [NTMax] splash off
+PASS a tela de login entra no modo TV (classe nt-tvmode) quando nao ha camera
+  estado: {"tvmode":true,"camTv":true,"imgShown":true,"imgBox":{"x":874,"y":282,"w":205,"h":205},"qr":{"w":246,"h":246,"text":"http://192.168.0.10:45678/0123456789abcdef0123456789abcdef"},"tvurlShown":true,"status":"Leia o QR com a câmera do celular (mesmo Wi-Fi) e envie o link da list","nt":{"started":1,"stopped":0}}
+PASS caixa da camera vira a caixa do QR (.nt-cam.nt-tv)
+PASS NtLink.start() chamado uma vez
+PASS QR desenhado como imagem (data URL)
+PASS QR visivel e dentro da caixa branca
+PASS QR decodificado pelo jsQR contem a URL da ponte (246x246)
+PASS titulo do lado direito trocado para o envio pelo celular
+PASS 3 passos explicam o envio pelo celular
+PASS URL de apoio visivel abaixo do QR
+PASS aviso antigo de camera indisponivel fica escondido no modo TV
+PASS status mostra a instrucao do celular (aguardando leitura, sem erro)
+PASS log registra o QR pronto com a porta (sem o token)
+PASS nenhum log expoe a URL/token do QR
+  [A] [NTMax] tv: link from phone len=10
+  [A] [NTMax] input len=10 kind=other
+PASS link invalido do celular: mensagem de erro pedindo para enviar de novo ("O QR foi lido, mas nao e um link nem uma lista M3U. Conteudo: nao-e-link Envie d")
+PASS link invalido mantem o modo TV, a ponte aberta e nao mexe no campo
+PASS QR continua visivel e legivel depois do erro
+  [A] [NTMax] tv: link from phone len=0
+PASS link vazio e ignorado
+  [A] [NTMax] tv: link from phone len=35
+  [A] [NTMax] input len=35 kind=url
+  [A] [NTMax] fetch start http://127.0.0.1:55927/td/lista.m3u
+  [A] [NTMax] fetch progress loaded=906
+  [A] [NTMax] fetch done status=200 bytes=903 ms=47
+  [A] [NTMax] list added id=lmybjujp0ce1 existed=false bytes=902 persisted=true
+  [A] [NTMax] list ready id=lmybjujp0ce1 existed=false count=8 persisted=true
+  [A] [NTMax] tv: link mode off
+  [A] [NTMax] catalog built channels=3 movies=2 series=1
+  depois do link: {"hasNtGo":false,"nt":{"started":1,"stopped":1},"tvState":{"on":false}}
+PASS link valido enviado pelo celular carrega a lista e sai da tela de login
+PASS log registra o link recebido do celular (so o tamanho)
+PASS a lista sintetica foi lida e guardada (list ready)
+PASS NtLink.stop() chamado uma vez ao concluir o login
+PASS estado tv.on volta para false
+PASS log registra o fim do modo link
+PASS ponte nao foi reiniciada sozinha
+  [A] [NTMax] tv: link from phone len=35
+  [A] [NTMax] tv: ignored outside login
+PASS link recebido fora da tela de login e ignorado sem reabrir a ponte
+PASS nenhum erro de JavaScript no caso A
+== Caso B: getUserMedia NotFoundError + NtLink ok ==
+  [B] [NTMax] adapter ready
+  [B] [NTMax] screen login
+  [B] [NTMax] camera: requesting
+  [B] [NTMax] camera: first request failed NotFoundError
+  [B] [NTMax] camera: error NotFoundError Requested device not found
+  [B] [NTMax] tv: camera ausente, ativando envio pelo celular
+  [B] [NTMax] tv: qr ready port=45678
+  [B] [NTMax] keyboard bridge installed
+  [B] [NTMax] splash off
+PASS log mostra o erro NotFoundError da camera
+PASS NotFoundError tambem ativa o modo TV
+PASS QR legivel tambem nesse caminho
+PASS aviso antigo nao aparece
+== Caso C: sem ponte (window.NtLink ausente) ==
+  [C] [NTMax] adapter ready
+  [C] [NTMax] screen login
+  [C] [NTMax] camera: requesting
+  [C] [NTMax] keyboard bridge installed
+  [C] [NTMax] camera: first request failed NotFoundError
+  [C] [NTMax] camera: error NotFoundError Requested device not found
+  [C] [NTMax] tv: camera ausente, ativando envio pelo celular
+  [C] [NTMax] tv: bridge unavailable 
+  [C] [NTMax] splash off
+PASS sem ponte nao entra no modo TV
+PASS aviso antigo de camera indisponivel aparece ("Câmera indisponível: nenhuma camera encontrada. Use o campo ao lado pa")
+PASS status mostra "Sem câmera" em erro
+PASS log registra ponte indisponivel
+PASS nenhum erro de JavaScript no caso C
+== Caso D: NtLink.start() responde ok:false ==
+  [D] [NTMax] adapter ready
+  [D] [NTMax] screen login
+  [D] [NTMax] camera: requesting
+  [D] [NTMax] keyboard bridge installed
+  [D] [NTMax] camera: first request failed NotFoundError
+  [D] [NTMax] camera: error NotFoundError Requested device not found
+  [D] [NTMax] tv: camera ausente, ativando envio pelo celular
+  [D] [NTMax] tv: rede ainda subindo, tentativa 2
+  [D] [NTMax] splash off
+  [D] [NTMax] tv: rede ainda subindo, tentativa 6
+  [D] [NTMax] tv: rede ainda subindo, tentativa 11
+  [D] [NTMax] tv: rede ainda subindo, tentativa 16
+  [D] [NTMax] tv: rede ainda subindo, tentativa 21
+  [D] [NTMax] tv: bridge unavailable sem_rede
+PASS start() com ok:false nao entra no modo TV
+PASS cai no aviso de camera indisponivel com link manual
+PASS log registra o motivo (sem_rede)
+TODOS OS PASSOS PASSARAM
